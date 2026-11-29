@@ -146,8 +146,8 @@ export default function PrivacyPolicyPage() {
         </li>
         <li>
           <strong className={strongClass}>Your settings:</strong> with each daily summary, the value of each choice on
-          the settings screen: the cube color, springiness, invert gyroscope and the double-tap action, and whether you
-          have unlocked the colors.
+          the settings screen: the cube color, style, 3D depth, touch ripples, cube animations, charging glow,
+          springiness, invert gyroscope and the double-tap action, and whether you have unlocked the colors.
         </li>
         <li>
           <strong className={strongClass}>Wallpaper changes:</strong> when you set Parallax Cube as your live wallpaper,
@@ -232,8 +232,9 @@ export default function PrivacyPolicyPage() {
 
       <H2>Settings stored on your device</H2>
       <P>
-        The app remembers the choices you make on its settings screen: the cube color, springiness, invert gyroscope and
-        the double-tap action, and whether you have unlocked the colors. These choices are saved in the app’s private
+        The app remembers the choices you make on its settings screen: the cube color, style, 3D depth, touch ripples,
+        cube animations, charging glow, springiness, invert gyroscope and the double-tap action, and whether you have
+        unlocked the colors. These choices are saved in the app’s private
         storage on your device, and they are removed when you clear the app’s data or uninstall the app. They stay on
         your phone, except that the app sends them with the daily summary while “Share anonymous usage data” is on, as
         described under “Usage data” above.
@@ -251,18 +252,24 @@ export default function PrivacyPolicyPage() {
       <H2>Device features the app uses</H2>
       <Ul>
         <li>
-          <strong className={strongClass}>Gyroscope.</strong> The app reads the gyroscope to tilt the cubes as you move
-          your phone. The Springiness and Invert Gyroscope settings change how it responds. The readings are used in real
-          time and are not recorded.
+          <strong className={strongClass}>Motion sensors.</strong> The app reads the gyroscope to tilt the cubes as you
+          move your phone, and the direction of gravity to shift the 3D view as you tip it. The Springiness, Invert
+          Gyroscope and 3D Depth settings change how it responds. The readings are used in real time and are not
+          recorded.
         </li>
         <li>
           <strong className={strongClass}>Home screen scrolling.</strong> The app reads how far you have scrolled between
           home screen pages, to slide the cubes as you swipe. This is used in real time and is not recorded.
         </li>
         <li>
-          <strong className={strongClass}>Touch.</strong> Depending on the double-tap setting, a double tap on your home
-          screen changes the cubes’ color or opens the settings screen. Touches are handled on the device and are not
-          recorded.
+          <strong className={strongClass}>Touch.</strong> A tap on your home screen sends a ripple through the cubes, and,
+          depending on the double-tap setting, a double tap changes the cubes’ color or opens the settings screen.
+          Touches are handled on the device and are not recorded.
+        </li>
+        <li>
+          <strong className={strongClass}>Battery.</strong> The app reads the battery level and whether the phone is
+          charging, to show the charging glow. These readings stay on the phone, with one exception: a crash report
+          includes the battery level, its temperature and the charging state.
         </li>
       </Ul>
 
