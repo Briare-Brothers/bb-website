@@ -35,8 +35,8 @@ export default function TermsOfServicePage() {
 
       <P>
         These terms apply to Parallax Cube (“the app”), a live wallpaper for Android published by Briare Brothers (“we”,
-        “us”) as Space Cadet Apps, and to the purchases made in it. By installing or using the app you agree to them. If
-        you don’t agree, please uninstall the app.
+        “us”) as Space Cadet Apps, and to the purchases that unlock its colors. By installing or using the app you agree
+        to them. If you don’t agree, please uninstall the app.
       </P>
 
       <H2>Using the app</H2>
@@ -48,9 +48,9 @@ export default function TermsOfServicePage() {
 
       <H2>Purchases</H2>
       <P>
-        The app is free. An optional one-time in-app purchase unlocks the 11 colors beyond White and Black, and the app
-        may also offer optional purchases that support its development. The price is shown in Google Play before you
-        buy. Purchases are made through Google Play under the{' '}
+        The app is free. Optional one-time in-app purchases, at several prices, support its development, and any one of
+        them unlocks the 11 colors beyond White and Black. The price is shown in Google Play before you buy. Purchases
+        are made through Google Play under the{' '}
         <a href="https://play.google.com/about/play-terms/" className={linkClass}>
           Google Play Terms of Service
         </a>
@@ -71,8 +71,8 @@ export default function TermsOfServicePage() {
 
       <H2>Ownership</H2>
       <P>
-        The app, its code, artwork and name belong to Briare Brothers and its licensors. Third-party and open-source
-        components are used under their own licences.
+        The app, its code, artwork and name belong to Briare Brothers and its licensors. Open-source components are
+        used under their own licences, listed in the app’s credits.
       </P>
 
       <H2>No warranty</H2>
