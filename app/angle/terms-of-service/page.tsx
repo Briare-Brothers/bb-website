@@ -31,12 +31,12 @@ export default function TermsOfServicePage() {
         <span className="gradient-text">Terms of Service</span>
       </h1>
       <p className="text-zinc-400">Angle live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective November 29, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 1, 2026</p>
 
       <P>
         These terms apply to Angle (“the app”), a live wallpaper for Android published by Briare Brothers (“we”, “us”)
-        as Space Cadet Apps, and to the purchase that unlocks its extra themes and the Paper style. By installing or
-        using the app you agree to them. If you don’t agree, please uninstall the app.
+        as Space Cadet Apps, and to the purchase that unlocks its extra themes, the Glass and Paper styles and Battery
+        Angle. By installing or using the app you agree to them. If you don’t agree, please uninstall the app.
       </P>
 
       <H2>Using the app</H2>
@@ -48,11 +48,11 @@ export default function TermsOfServicePage() {
 
       <H2>Purchases</H2>
       <P>
-        The app is free. An optional in-app purchase supports its development and unlocks six more themes (Aurora,
-        Sunset, Ocean, Ember, Candy and Daylight) and the Paper style. You pay what you want: the unlock screen offers
-        several prices, and any one of them unlocks the same things. It is a one-time purchase, not a subscription. A
-        donation bought in the app’s 2014–2016 version unlocks them too. The price is shown in Google Play before you
-        buy. Purchases are made through Google Play under the{' '}
+        The app is free. An optional in-app purchase supports its development and unlocks five more themes (Aurora,
+        Ocean, Ember, Candy and Daylight), the Glass and Paper styles, and Battery Angle. You pay what you want: the
+        unlock screen offers several prices, and any one of them unlocks the same things. It is a one-time purchase, not
+        a subscription. A donation bought in the app’s 2014–2016 version unlocks them too. The price is shown in Google
+        Play before you buy. Purchases are made through Google Play under the{' '}
         <a href="https://play.google.com/about/play-terms/" className={linkClass}>
           Google Play Terms of Service
         </a>

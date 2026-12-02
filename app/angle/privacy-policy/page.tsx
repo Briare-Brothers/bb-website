@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Angle live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective November 29, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 1, 2026</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Angle sends a crash report from your phone when
@@ -144,8 +144,9 @@ export default function PrivacyPolicyPage() {
         </li>
         <li>
           <strong className={strongClass}>Your settings:</strong> with each daily summary, the value of each choice on
-          the settings screen (Theme, Style, Your Color, Angle, Breathe, Speed, Depth of Field, Double-Tap Action and
-          Swipe to Scroll), and whether you have unlocked the extra themes and the Paper style.
+          the settings screen (Theme, Style, Your Color, Angle, Battery Angle, Speed, Depth of Field, Focus Time, Tilt
+          Depth, Double-Tap Action and Swipe to Scroll), and whether you have unlocked the extra themes, the Glass and
+          Paper styles and Battery Angle.
         </li>
         <li>
           <strong className={strongClass}>Wallpaper changes:</strong> when you set Angle as your live wallpaper, or
@@ -194,11 +195,11 @@ export default function PrivacyPolicyPage() {
       <H2>Settings stored on your device</H2>
       <P>
         The app remembers the choices you make on its settings screen: the theme, the style, the color you pick for
-        Your Color, the Angle, Breathe, Speed, Depth of Field, Double-Tap Action and Swipe to Scroll settings, and
-        whether you have unlocked the extra themes and the Paper style. These choices are saved in the app’s private
-        storage on your device, and they are removed when you clear the app’s data or uninstall the app. They stay on
-        your phone, except that the app sends them with the daily summary while “Share anonymous usage data” is on, as
-        described under “Usage data” above.
+        Your Color, the Angle, Battery Angle, Speed, Depth of Field, Focus Time, Tilt Depth, Double-Tap Action and
+        Swipe to Scroll settings, and whether you have unlocked the extra themes, the Glass and Paper styles and
+        Battery Angle. These choices are saved in the app’s private storage on your device, and they are removed when
+        you clear the app’s data or uninstall the app. They stay on your phone, except that the app sends them with the
+        daily summary while “Share anonymous usage data” is on, as described under “Usage data” above.
       </P>
       <P>
         The same private storage holds the random install ID, any crash reports waiting to be sent, the day’s usage
@@ -209,9 +210,15 @@ export default function PrivacyPolicyPage() {
       <H2>Device features the app uses</H2>
       <Ul>
         <li>
-          <strong className={strongClass}>Motion sensor.</strong> With the Paper style, the app reads the accelerometer
-          so that the light on the folded angles follows your phone’s tilt. The readings are used in real time and are
-          not recorded. The app doesn’t use the gyroscope.
+          <strong className={strongClass}>Motion sensor.</strong> The app reads the accelerometer for Tilt Depth, which
+          moves near and far angles as you tilt your phone, and so that the light on Glass and Paper angles follows the
+          tilt. The readings are used in real time and are not recorded. The app doesn’t use the gyroscope.
+        </li>
+        <li>
+          <strong className={strongClass}>Battery.</strong> If you turn on Battery Angle, the app reads the battery level
+          and whether the phone is charging, to set how wide the angles open and to show a wave of light while it
+          charges. These readings are used in real time and are not recorded. Separately, a crash report includes the
+          battery level, its temperature and whether the phone is charging at the time of the crash.
         </li>
         <li>
           <strong className={strongClass}>Home screen scrolling.</strong> The app reads how far you have scrolled between
@@ -231,11 +238,12 @@ export default function PrivacyPolicyPage() {
 
       <H2>In-app purchases</H2>
       <P>
-        An optional one-time purchase supports the app and unlocks six more themes (Aurora, Sunset, Ocean, Ember, Candy
-        and Daylight) and the Paper style. You choose what to pay from several prices, and any of them unlocks the same
-        things. A donation bought in the app’s 2014–2016 version unlocks them too. Google Play processes the purchase:
-        the app never sees your payment details. The app asks Google Play on your phone which of its products you have
-        bought, so that the themes stay unlocked after a reinstall. Google’s handling of purchases is described in the{' '}
+        An optional one-time purchase supports the app and unlocks five more themes (Aurora, Ocean, Ember, Candy and
+        Daylight), the Glass and Paper styles, and Battery Angle. You choose what to pay from several prices, and any of
+        them unlocks the same things. A donation bought in the app’s 2014–2016 version unlocks them too. Google Play
+        processes the purchase: the app never sees your payment details. The app asks Google Play on your phone which of
+        its products you have bought, so that everything stays unlocked after a reinstall. Google’s handling of
+        purchases is described in the{' '}
         <a href="https://policies.google.com/privacy" className={linkClass}>
           Google Privacy Policy
         </a>
