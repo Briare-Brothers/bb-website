@@ -211,10 +211,12 @@ export default function PrivacyPolicyPage() {
       <Ul>
         <li>
           <strong className={strongClass}>Motion sensors.</strong> For Parallax, which shifts near and far angles like
-          the view through a window as you turn your phone, the app reads the gyroscope, or the accelerometer on phones
-          without one. The gyroscope is on only while the wallpaper is on screen and Parallax is above 0. The app also
-          reads the accelerometer so that the light on Glass and Paper angles follows the tilt. The readings are used
-          in real time on your phone and are not recorded or sent.
+          the view through a window as you turn your phone, the app reads the gyroscope and the Android sensors built
+          on it (rotation, gravity and linear acceleration, which also draw on the accelerometer and the compass). On
+          phones without a gyroscope it uses the accelerometer instead. These sensors are on only while the wallpaper
+          is on screen and Parallax is above 0. The app also reads the accelerometer so that the light on Glass and
+          Paper angles follows the tilt. The readings are used in real time on your phone and are not recorded or
+          sent.
         </li>
         <li>
           <strong className={strongClass}>Battery.</strong> If you turn on Battery Angle, the app reads the battery level
