@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Angle live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 3, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 4, 2026</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Angle sends a crash report from your phone when
