@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Angle live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 1, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 4, 2026</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Angle sends a crash report from your phone when
@@ -144,8 +144,8 @@ export default function PrivacyPolicyPage() {
         </li>
         <li>
           <strong className={strongClass}>Your settings:</strong> with each daily summary, the value of each choice on
-          the settings screen (Theme, Style, Your Color, Angle, Battery Angle, Speed, Depth of Field, Focus Time, Tilt
-          Depth, Double-Tap Action and Swipe to Scroll), and whether you have unlocked the extra themes, the Glass and
+          the settings screen (Theme, Style, Your Color, Angle, Battery Angle, Speed, Direction, Depth of Field, Focus
+          Distance, Parallax and Double-Tap Action), and whether you have unlocked the extra themes, the Glass and
           Paper styles and Battery Angle.
         </li>
         <li>
@@ -195,8 +195,8 @@ export default function PrivacyPolicyPage() {
       <H2>Settings stored on your device</H2>
       <P>
         The app remembers the choices you make on its settings screen: the theme, the style, the color you pick for
-        Your Color, the Angle, Battery Angle, Speed, Depth of Field, Focus Time, Tilt Depth, Double-Tap Action and
-        Swipe to Scroll settings, and whether you have unlocked the extra themes, the Glass and Paper styles and
+        Your Color, the Angle, Battery Angle, Speed, Direction, Depth of Field, Focus Distance, Parallax and
+        Double-Tap Action settings, and whether you have unlocked the extra themes, the Glass and Paper styles and
         Battery Angle. These choices are saved in the app’s private storage on your device, and they are removed when
         you clear the app’s data or uninstall the app. They stay on your phone, except that the app sends them with the
         daily summary while “Share anonymous usage data” is on, as described under “Usage data” above.
@@ -210,9 +210,13 @@ export default function PrivacyPolicyPage() {
       <H2>Device features the app uses</H2>
       <Ul>
         <li>
-          <strong className={strongClass}>Motion sensor.</strong> The app reads the accelerometer for Tilt Depth, which
-          moves near and far angles as you tilt your phone, and so that the light on Glass and Paper angles follows the
-          tilt. The readings are used in real time and are not recorded. The app doesn’t use the gyroscope.
+          <strong className={strongClass}>Motion sensors.</strong> For Parallax, which shifts near and far angles like
+          the view through a window as you turn your phone, the app reads the gyroscope and the Android sensors built
+          on it (rotation, gravity and linear acceleration, which also draw on the accelerometer and the compass). On
+          phones without a gyroscope it uses the accelerometer instead. These sensors are on only while the wallpaper
+          is on screen and Parallax is above 0. The app also reads the accelerometer so that the light on Glass and
+          Paper angles follows the tilt. The readings are used in real time on your phone and are not recorded or
+          sent.
         </li>
         <li>
           <strong className={strongClass}>Battery.</strong> If you turn on Battery Angle, the app reads the battery level
@@ -221,14 +225,9 @@ export default function PrivacyPolicyPage() {
           battery level, its temperature and whether the phone is charging at the time of the crash.
         </li>
         <li>
-          <strong className={strongClass}>Home screen scrolling.</strong> The app reads how far you have scrolled between
-          home screen pages, to move the view as you swipe. With Swipe to Scroll on, it follows your finger instead. This
-          is used in real time and is not recorded.
-        </li>
-        <li>
-          <strong className={strongClass}>Touch.</strong> A tap on your home screen brings the angle under your finger
-          into focus for the Depth of Field effect, and, depending on the Double-Tap Action setting, a double tap
-          changes the color or opens the settings screen. Touches are handled on the device and are not recorded.
+          <strong className={strongClass}>Touch.</strong> Depending on the Double-Tap Action setting, a double tap on
+          your home screen changes the color or opens the settings screen. Touches are handled on the device and are
+          not recorded.
         </li>
         <li>
           <strong className={strongClass}>Clock.</strong> The Daylight theme changes with the time of day, using your
