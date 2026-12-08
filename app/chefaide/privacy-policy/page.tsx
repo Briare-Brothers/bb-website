@@ -355,12 +355,11 @@ export default function PrivacyPolicyPage() {
       </P>
       <P>
         Deleting your account in the app doesn’t remove the record of what you did in the app that Mixpanel already
-        holds, or RevenueCat’s purchase records. Both are kept under your account ID. Mixpanel’s record holds IDs,
-        counts and codes, and not your email address, your name or the text of your recipes or messages. To have
-        these records deleted too, email us from the address on the account before you delete it, and we will delete
-        them within 30 days. Once the account is gone, we may not be able to tell which records were yours. If you no
-        longer have the app, email us from that address and we will delete the account, everything above and those
-        records for you.
+        holds, or RevenueCat’s purchase records. Both are kept under your account ID. Mixpanel’s record doesn’t
+        include your email address, your name or the text of your recipes or messages. To have these records deleted
+        too, email us from the address on the account before you delete it, and we will delete them within 30 days.
+        Once the account is gone, we may not be able to tell which records were yours. If you no longer have the app,
+        email us from that address and we will delete the account, everything above and those records for you.
       </P>
 
       <H2>Your rights</H2>
