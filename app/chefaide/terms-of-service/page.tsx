@@ -32,7 +32,7 @@ export default function TermsOfServicePage() {
         <span className="gradient-text">Terms of Service</span>
       </h1>
       <p className="text-zinc-400">ChefAide AI recipe app for Android and iOS</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 7, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 8, 2026</p>
 
       <P>
         These terms apply to ChefAide (“the app”), a recipe app for Android and iOS that writes recipes with AI and

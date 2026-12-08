@@ -39,14 +39,15 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">ChefAide AI recipe app for Android and iOS</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 7, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 8, 2026</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> ChefAide needs an account. It keeps your email
         address, your name, your recipes and your chats on our servers so the app can show them to you. What you type
         is sent to AI services (Anthropic, OpenAI and Google) so they can write your recipes. The app sends usage
-        data, including your email address and name, to Mixpanel, and it sends usage data and crash reports to Google.
-        If you watch an ad to unlock a recipe, Google’s ad service collects data too. You can delete your account, and
+        data to Mixpanel under your account ID, without your email address or name, and it sends usage data and crash
+        reports to Google. If you watch an ad to unlock a recipe, Google’s ad service collects data too. You can
+        delete your account, and
         everything stored in it, from the app’s settings.
       </p>
 
@@ -170,18 +171,22 @@ export default function PrivacyPolicyPage() {
       </P>
       <Ul>
         <li>
-          <strong className={strongClass}>Who you are:</strong> your account ID, email address and name, when your
-          account was created and when you last signed in.
+          <strong className={strongClass}>Your account:</strong> its ID, when it was created and when you last signed
+          in, and, once you buy or restore ChefAide Pro, that you have Pro and which plan. Your email address and name
+          are not sent.
         </li>
         <li>
           <strong className={strongClass}>What you do in the app:</strong> opening it, the welcome screens you see,
           signing up, in and out and which method you used, the tabs you open, opening the settings, and starting,
           opening and deleting conversations. When you send a chat message, its length is sent but not its text. If
-          signing in or a purchase fails, the error message is sent.
+          signing up, signing in, a purchase or a restore fails, a short code for the kind of failure is sent, such as
+          the one for a wrong password or a network problem. The error’s own text is not sent.
         </li>
         <li>
-          <strong className={strongClass}>Your recipes:</strong> when you view or delete a recipe, its ID and title.
-          When you ask for a change on a recipe’s own page, the text of your request.
+          <strong className={strongClass}>Your recipes:</strong> the recipe’s ID when you view a recipe, delete one or
+          undo the deletion, change one on its own page, or unlock one with an ad or a subscription. With a change,
+          which kind it is and, if you typed the request, how long it is. A recipe’s title and the text of your request are not
+          sent.
         </li>
         <li>
           <strong className={strongClass}>Subscription steps:</strong> seeing the subscription screen, the plan you
@@ -331,8 +336,8 @@ export default function PrivacyPolicyPage() {
         picture stays in our storage until you delete your account, or until you ask us to remove it. Our servers
         keep logs for finding faults. They note your account ID, the first 50 characters of each message or request
         you send, and the link when you import a recipe. Google Cloud keeps those logs for a limited time and then
-        deletes them. Mixpanel and RevenueCat keep what they hold until we delete it.
-        Google keeps crash reports and Google Analytics data for the periods set out in Firebase’s privacy terms,
+        deletes them. Mixpanel keeps the record of what you did in the app, and RevenueCat keeps its purchase
+        records, until we delete them. Google keeps crash reports and Google Analytics data for the periods set out in Firebase’s privacy terms,
         linked above.
       </P>
 
@@ -341,16 +346,21 @@ export default function PrivacyPolicyPage() {
         You can delete your account in the app under <strong className={strongClass}>Settings › Delete Account</strong>
         . That permanently deletes your sign-in, your recipes with their earlier versions and chats, your
         conversations, your recipe pictures, your usage totals, any ad confirmations, and our log of your subscription
-        events. It cannot be undone.
+        events. It cannot be undone. The app then asks Mixpanel to delete the analytics profile kept under your
+        account ID.
       </P>
       <P>
         Deleting your account doesn’t cancel a ChefAide Pro subscription. To stop being charged, cancel it in your App
         Store or Google Play subscriptions.
       </P>
       <P>
-        Deleting your account in the app doesn’t remove what Mixpanel and RevenueCat hold about you. Email us from
-        the address on the account and we will delete those records within 30 days. If you no longer have the app,
-        email us from that address and we will delete the account and everything above for you.
+        Deleting your account in the app doesn’t remove the record of what you did in the app that Mixpanel already
+        holds, or RevenueCat’s purchase records. Both are kept under your account ID. Mixpanel’s record holds IDs,
+        counts and codes, and not your email address, your name or the text of your recipes or messages. To have
+        these records deleted too, email us from the address on the account before you delete it, and we will delete
+        them within 30 days. Once the account is gone, we may not be able to tell which records were yours. If you no
+        longer have the app, email us from that address and we will delete the account, everything above and those
+        records for you.
       </P>
 
       <H2>Your rights</H2>
