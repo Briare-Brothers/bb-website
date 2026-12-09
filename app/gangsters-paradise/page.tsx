@@ -60,10 +60,6 @@ export default function GangstersParadisePage() {
       intro={intro}
       features={features}
       included={included}
-      privacy={{
-        title: 'No accounts, no ads',
-        body: 'No analytics and no purchases. From the update that adds crash reporting, the app sends crash reports so we can fix problems.',
-      }}
     />
   );
 }
