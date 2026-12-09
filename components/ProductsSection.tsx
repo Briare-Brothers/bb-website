@@ -5,9 +5,33 @@ import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { ExternalLink, Github, ArrowUpRight, Layers, Smartphone } from 'lucide-react';
 import Link from 'next/link';
-import { appPath, apps, playUrl } from '@/lib/apps';
+import Image from 'next/image';
+import { appPath, apps, appSlugs, iconPath, playUrl, type WallpaperApp } from '@/lib/apps';
 
-const products = [
+interface Product {
+  id: string;
+  title: string;
+  tagline: string;
+  description: string;
+  status: string;
+  statusClass: string;
+  dotClass: string;
+  accent: string;
+  tags: string[];
+  size: string;
+  github: string | null;
+  /** Renders an "App Store" button. */
+  link: string | null;
+  /** Renders a "Google Play" button. */
+  linkAndroid?: string;
+  /** Internal route for a "Learn more" link. */
+  page?: string;
+  /** Renders a list of wallpapers inside the card, one row each. */
+  wallpapers?: WallpaperApp[];
+  metric: { value: string; label: string };
+}
+
+const products: Product[] = [
   {
     id: 'aboyeur',
     title: 'Aboyeur',
@@ -73,11 +97,11 @@ const products = [
     metric: { value: 'Published', label: 'Unity Asset Store' },
   },
   {
-    id: 'enchantedrose',
-    title: 'Enchanted Rose',
-    tagline: 'Android Live Wallpaper',
+    id: 'wallpapers',
+    title: 'Live Wallpapers',
+    tagline: 'Android Live Wallpapers',
     description:
-      'A 3D rose under glass that doubles as a battery meter: it wilts and drops its petals as your battery runs down, and life flows back into it while you charge. Six backgrounds, nine petal colors and four glass jars.',
+      'Real-time 3D live wallpapers for Android, built in Unity on our own Live Wallpaper SDK.',
     status: 'LIVE',
     statusClass: 'text-green-400',
     dotClass: 'dot-live',
@@ -86,99 +110,9 @@ const products = [
     size: 'small',
     github: null,
     link: null,
-    linkAndroid: playUrl(apps['enchanted-rose']),
-    page: appPath(apps['enchanted-rose']),
-    metric: { value: 'Google Play', label: 'available now' },
-  },
-  {
-    id: 'reactor',
-    title: 'Reactor',
-    tagline: 'Android Live Wallpaper',
-    description:
-      'A glowing 3D reactor core with lightning that moves as you tilt your phone. Three sci-fi scenes (a circuit board, deep space and a containment lab) in seven colors, with a color that can follow your battery level.',
-    status: 'LIVE',
-    statusClass: 'text-green-400',
-    dotClass: 'dot-live',
-    accent: '#22c55e',
-    tags: ['Unity', 'Android', 'Live Wallpaper', '3D'],
-    size: 'small',
-    github: null,
-    link: null,
-    linkAndroid: playUrl(apps.reactor),
-    page: appPath(apps.reactor),
-    metric: { value: 'Google Play', label: 'available now' },
-  },
-  {
-    id: 'materials',
-    title: 'Materials',
-    tagline: 'Android Live Wallpaper',
-    description:
-      '33 realistic 3D materials, from flowing lava and hammered gold to carbon fiber and river stones, that turn, shift and catch the light as you tilt your phone.',
-    status: 'LIVE',
-    statusClass: 'text-green-400',
-    dotClass: 'dot-live',
-    accent: '#22c55e',
-    tags: ['Unity', 'Android', 'Live Wallpaper', '3D'],
-    size: 'small',
-    github: null,
-    link: null,
-    linkAndroid: playUrl(apps['material-live-wallpaper']),
-    page: appPath(apps['material-live-wallpaper']),
-    metric: { value: 'Google Play', label: 'available now' },
-  },
-  {
-    id: 'hexorb',
-    title: 'HexOrb',
-    tagline: 'Android Live Wallpaper',
-    description:
-      'A glowing 3D orb of hexagons that ripples when you touch it, spins with your swipes and bursts with light when you plug in your phone. Nine colors, switched with a double-tap.',
-    status: 'LIVE',
-    statusClass: 'text-green-400',
-    dotClass: 'dot-live',
-    accent: '#22c55e',
-    tags: ['Unity', 'Android', 'Live Wallpaper', '3D'],
-    size: 'small',
-    github: null,
-    link: null,
-    linkAndroid: playUrl(apps.hexorb),
-    page: appPath(apps.hexorb),
-    metric: { value: 'Google Play', label: 'available now' },
-  },
-  {
-    id: 'gangstersparadise',
-    title: 'Gangsters Paradise',
-    tagline: 'Android Live Wallpaper',
-    description:
-      'A 3D mafia hideout on your home screen. Pick the basement or the yakuza den, choose the drink, smoke, gun and ashtray on the table, and tilt your phone to look around. A wall clock keeps your real time. No ads and no accounts.',
-    status: 'LIVE',
-    statusClass: 'text-green-400',
-    dotClass: 'dot-live',
-    accent: '#22c55e',
-    tags: ['Unity', 'Android', 'Live Wallpaper', '3D'],
-    size: 'small',
-    github: null,
-    link: null,
-    linkAndroid: playUrl(apps['gangsters-paradise']),
-    page: appPath(apps['gangsters-paradise']),
-    metric: { value: 'Google Play', label: 'available now' },
-  },
-  {
-    id: 'tiltwater',
-    title: 'Tiltwater',
-    tagline: 'Android Live Wallpaper',
-    description:
-      'A little pool of water on your home screen, filled to your battery level, that stays level with the real horizon as you tilt your phone. Tap to splash, drag to stir, and float a pirate ship or a rubber duck. Five worlds, four of them unlocked with one purchase.',
-    status: 'LIVE',
-    statusClass: 'text-green-400',
-    dotClass: 'dot-live',
-    accent: '#22c55e',
-    tags: ['Unity', 'Android', 'Live Wallpaper', 'Physics'],
-    size: 'small',
-    github: null,
-    link: null,
-    linkAndroid: playUrl(apps.tiltwater),
-    page: appPath(apps.tiltwater),
-    metric: { value: 'Google Play', label: 'available now' },
+    // One card for every wallpaper: each row links to its page and its Play listing.
+    wallpapers: appSlugs.map((slug) => apps[slug]),
+    metric: { value: String(appSlugs.length), label: 'wallpapers on Google Play' },
   },
   {
     id: 'mtgdb',
@@ -266,8 +200,8 @@ export default function ProductsSection() {
                       <ExternalLink className="w-3.5 h-3.5 text-zinc-400" />
                     </a>
                   )}
-                  {(p as any).linkAndroid && (
-                    <a href={(p as any).linkAndroid} target="_blank" rel="noopener noreferrer"
+                  {p.linkAndroid && (
+                    <a href={p.linkAndroid} target="_blank" rel="noopener noreferrer"
                       className="p-2 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.06] transition-colors" title="Google Play">
                       <Smartphone className="w-3.5 h-3.5 text-zinc-400" />
                     </a>
@@ -280,6 +214,40 @@ export default function ProductsSection() {
                 <h3 className="text-2xl font-black tracking-tight text-white mb-1">{p.title}</h3>
                 <p className="text-sm font-medium mb-5" style={{ color: p.accent }}>{p.tagline}</p>
                 <p className="text-zinc-500 text-sm leading-relaxed mb-8">{p.description}</p>
+
+                {/* Wallpaper list */}
+                {p.wallpapers && (
+                  <ul className="mb-8 divide-y divide-white/[0.06] border-y border-white/[0.06]">
+                    {p.wallpapers.map((app) => (
+                      <li key={app.slug} className="flex items-center gap-3 py-3">
+                        <Link href={appPath(app)} className="flex items-center gap-3 min-w-0 flex-1 group/row">
+                          <Image
+                            src={iconPath(app)}
+                            alt=""
+                            width={40}
+                            height={40}
+                            className="w-10 h-10 rounded-lg shrink-0"
+                          />
+                          <span className="min-w-0">
+                            <span className="block text-sm font-semibold text-white group-hover/row:underline">
+                              {app.name}
+                            </span>
+                            <span className="block text-xs text-zinc-500 leading-snug">{app.shortDescription}</span>
+                          </span>
+                        </Link>
+                        <a
+                          href={playUrl(app)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="p-2 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.06] transition-colors shrink-0"
+                          title={`${app.name} on Google Play`}
+                        >
+                          <Smartphone className="w-3.5 h-3.5 text-zinc-400" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 {/* Tags */}
                 <div className="flex flex-wrap gap-2 mb-8">
