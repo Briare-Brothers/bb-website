@@ -224,6 +224,10 @@ export default function PrivacyPolicyPage() {
           <strong className={strongClass}>Clock.</strong> The clock on the wall shows your device’s local time.
         </li>
       </Ul>
+      <P>
+        The wallpaper itself doesn’t use the battery level. A crash report records it as part of the device details
+        described above.
+      </P>
 
       <H2>Permissions</H2>
       <P>

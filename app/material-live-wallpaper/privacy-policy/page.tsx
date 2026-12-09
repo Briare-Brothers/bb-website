@@ -72,7 +72,7 @@ export default function PrivacyPolicyPage() {
         <li>no user accounts or sign-in;</li>
         <li>no advertising and no advertising ID;</li>
         <li>no server of its own;</li>
-        <li>no access to your location, contacts, camera, microphone, photos or files.</li>
+        <li>no permission to use your phone’s location, contacts, camera, microphone, photos or files.</li>
       </Ul>
 
       <H2>Crash reports</H2>
@@ -258,6 +258,10 @@ export default function PrivacyPolicyPage() {
           device and are not recorded.
         </li>
       </Ul>
+      <P>
+        The wallpaper itself doesn’t use the battery level. A crash report records it as part of the device details
+        described above.
+      </P>
 
       <H2>Permissions</H2>
       <P>
