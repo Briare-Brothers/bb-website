@@ -44,13 +44,13 @@ ChefAide (`app/chefaide/`, added 2026-12-07 so its store listings have policy UR
 **Reveal pattern.** Every home-page component is `'use client'`. Hero and Navigation animate on mount. The below-the-fold sections (Products, Software, About, Contact) all use the same pattern: a `useRef` on the section container plus framer-motion `useInView(ref, { once: true, amount: ... })` driving `animate`. New home sections should copy this rather than invent another.
 
 **Content is hardcoded data inside components, and some of it is duplicated.** When a product is added, removed, renamed, or changes status, update all of:
-- the `products` array in `components/ProductsSection.tsx` (card content, status, accent hex, store links, and an optional `page` path that renders a "Learn more" link to an internal route). `link` renders an "App Store" button and `linkAndroid` a "Google Play" one; the wallpaper cards take their Play URL and `page` from `lib/apps.ts`.
+- the `products` array in `components/ProductsSection.tsx` (card content, status, accent hex, store links, and an optional `page` path that renders a "Learn more" link to an internal route). `link` renders an "App Store" button and `linkAndroid` a "Google Play" one. The six wallpapers share one "Live Wallpapers" card: its `wallpapers` list comes from `appSlugs` in `lib/apps.ts`, and each row shows the app's icon, name and short description, links to its landing page and has its own Google Play button. A new wallpaper in `lib/apps.ts` appears in that card without a change here.
 - the "Products Shipped" stat in `components/Hero.tsx`
 - the "Products" row in the facts list in `components/AboutSection.tsx`
 - `description` and `keywords` in the `metadata` export in `app/layout.tsx`
 - for a live wallpaper, its entry in `lib/apps.ts`, its folder under `app/` and its images under `public/apps/`
 
-"Products Shipped" counts the cards marked LIVE (8 on 2026-11-20: Aboyeur, the Live Wallpaper SDK, MTGDB and the five wallpapers; 9 with Tiltwater). Before then it counted every card, in development or not.
+"Products Shipped" counts the cards marked LIVE (8 on 2026-11-20: Aboyeur, the Live Wallpaper SDK, MTGDB and the five wallpapers; 9 with Tiltwater). The wallpapers still count one each, though they share a single card since 2026-12-09. Before then it counted every card, in development or not.
 
 The Aboyeur order count is duplicated the same way: it appears in the Hero "Orders Processed" stat and twice in the Aboyeur entry in `ProductsSection.tsx` (the `description` text and `metric.value`). Update all three together.
 
