@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Marketing site for Briare Brothers. A Next.js 14 App Router site exported as static HTML: a one-page home route with a Three.js background and framer-motion reveals, plus static landing and legal pages for the five live wallpapers under `/reactor`, `/enchanted-rose`, `/material-live-wallpaper`, `/hexorb` and `/gangsters-paradise`. Node 20 is pinned in `.node-version` and `netlify.toml`.
+Marketing site for Briare Brothers. A Next.js 14 App Router site exported as static HTML: a one-page home route with a Three.js background and framer-motion reveals, plus static landing and legal pages for the six live wallpapers under `/reactor`, `/enchanted-rose`, `/material-live-wallpaper`, `/hexorb`, `/gangsters-paradise` and `/tiltwater`. Node 20 is pinned in `.node-version` and `netlify.toml`.
 
 ## Commands
 
@@ -50,7 +50,7 @@ ChefAide (`app/chefaide/`, added 2026-12-07 so its store listings have policy UR
 - `description` and `keywords` in the `metadata` export in `app/layout.tsx`
 - for a live wallpaper, its entry in `lib/apps.ts`, its folder under `app/` and its images under `public/apps/`
 
-"Products Shipped" counts the cards marked LIVE (8 on 2026-11-20: Aboyeur, the Live Wallpaper SDK, MTGDB and the five wallpapers). Before then it counted every card, in development or not.
+"Products Shipped" counts the cards marked LIVE (8 on 2026-11-20: Aboyeur, the Live Wallpaper SDK, MTGDB and the five wallpapers; 9 with Tiltwater). Before then it counted every card, in development or not.
 
 The Aboyeur order count is duplicated the same way: it appears in the Hero "Orders Processed" stat and twice in the Aboyeur entry in `ProductsSection.tsx` (the `description` text and `metric.value`). Update all three together.
 

@@ -8,9 +8,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Briare Brothers | Android Live Wallpapers & Software",
   description:
-    "Briare Brothers is a two-person indie studio making 3D live wallpapers for Android (Enchanted Rose, Reactor, Materials, HexOrb and Gangsters Paradise), the Live Wallpaper SDK for Unity, the MTGDB card database and the Aboyeur kitchen display system.",
+    "Briare Brothers is a two-person indie studio making live wallpapers for Android (Enchanted Rose, Reactor, Materials, HexOrb, Gangsters Paradise and Tiltwater), the Live Wallpaper SDK for Unity, the MTGDB card database and the Aboyeur kitchen display system.",
   keywords:
-    "live wallpaper, Android live wallpaper, 3D live wallpaper, Briare Brothers, Enchanted Rose, Reactor, Materials, HexOrb, Gangsters Paradise, Live Wallpaper SDK, Unity, MTGDB, Aboyeur, indie dev",
+    "live wallpaper, Android live wallpaper, 3D live wallpaper, Briare Brothers, Enchanted Rose, Reactor, Materials, HexOrb, Gangsters Paradise, Tiltwater, Live Wallpaper SDK, Unity, MTGDB, Aboyeur, indie dev",
 };
 
 export default function RootLayout({

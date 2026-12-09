@@ -59,6 +59,12 @@ APPS = {
         'accent': (239, 68, 68),
         'icon': ICONS / 'hexorb-play.png',
     },
+    'tiltwater': {
+        'name': 'Tiltwater',
+        'subtitle': 'Water Live Wallpaper',
+        'accent': (30, 167, 189),
+        'icon': ICONS / 'tiltwater-play.png',
+    },
 }
 
 # Real screenshots, in gallery order (screen-1 first), from each app's Play store assets
@@ -77,6 +83,7 @@ SCREENSHOTS = {
     'gangsters-paradise': _shots('gangsters-paradise', 'phone-01-hero', 'phone-02-basement', 'phone-03-yakuza',
                                  'phone-04-clock'),
     'hexorb': _shots('hexorb', 'phone-01-hero', 'phone-02-touch', 'phone-03-charging', 'phone-04-colors'),
+    'tiltwater': _shots('tiltwater', 'phone-01-hero', 'phone-02-tilt', 'phone-03-touch', 'phone-06-station'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows

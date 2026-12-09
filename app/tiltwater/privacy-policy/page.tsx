@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Tiltwater live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 8, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 9, 2026</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Tiltwater sends a crash report from your phone when
@@ -100,7 +100,8 @@ export default function PrivacyPolicyPage() {
         <li>
           <strong className={strongClass}>A random install ID</strong> that the app creates the first time it runs. It
           lets us tell how many phones a problem affects. It isn’t linked to your name, your Google account or your
-          advertising ID. Clearing the app’s data or uninstalling the app deletes it.
+          advertising ID. Clearing the app’s data deletes it, and so does uninstalling the app, unless Android’s
+          backup puts the app’s data back when you reinstall it (see “Settings stored on your device”).
         </li>
         <li>
           <strong className={strongClass}>An approximate location:</strong> Sentry works out the country, and
@@ -187,7 +188,7 @@ export default function PrivacyPolicyPage() {
       <P>
         Turning off “Share anonymous usage data” stops usage data and crash reports together: the app stops counting and
         sends nothing more to Google Analytics or to Sentry, and crash reports waiting on your phone stay unsent. Turning
-        it back on starts both again. Turning it off doesn’t delete what was already sent; “Your rights and deleting your
+        it back on starts both again, though some crash reports only start again after the app next restarts. Turning it off doesn’t delete what was already sent; “Your rights and deleting your
         data” below says how to ask us to.
       </P>
 
@@ -196,14 +197,16 @@ export default function PrivacyPolicyPage() {
         The app remembers the choices you make on its settings screen: the world, what floats on the water, the water
         level, the Real Horizon, Pour When Charging, Rest When It’s Quiet, Smoother Touch and Battery Saver settings, and
         whether you have unlocked the extra worlds. These choices are saved in the app’s private storage on your device,
-        and they are removed when you clear the app’s data or uninstall the app. They stay on your phone, except that
+        and they are removed when you clear the app’s data or uninstall the app. If Android’s backup is on for
+        the app, Android may keep a copy and put it back when you reinstall the app. They stay on your phone, except that
         the app sends them with the daily summary while “Share anonymous usage data” is on, as described under “Usage
         data” above.
       </P>
       <P>
         The same private storage holds the random install ID, any crash reports waiting to be sent, the day’s usage
         counts until they’re sent, and the app-instance ID Google Analytics created. Clearing the app’s data or
-        uninstalling the app removes them too, and the app then gets new IDs.
+        uninstalling the app removes them too, and the app then gets new IDs, unless Android’s backup puts them back
+        when you reinstall it.
       </P>
 
       <H2>Device features the app uses</H2>
@@ -274,7 +277,8 @@ export default function PrivacyPolicyPage() {
         tell which records came from you. If you email us your phone’s model and roughly when you used the app or when
         it crashed, we will delete the matching crash reports and usage data within 30 days. To stop sending either,
         turn off “Share anonymous usage data” in the settings. To remove the settings, IDs, usage counts and waiting
-        reports stored on your device, clear the app’s data in Android’s settings or uninstall the app.
+        reports stored on your device, clear the app’s data in Android’s settings or uninstall the app. If Android’s backup is on for the app,
+        Android may put them back when you reinstall it.
       </P>
 
       <H2>Changes to this policy</H2>

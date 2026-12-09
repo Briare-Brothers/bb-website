@@ -1,9 +1,15 @@
-// The five live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The six live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
 
-export type AppSlug = 'reactor' | 'enchanted-rose' | 'material-live-wallpaper' | 'gangsters-paradise' | 'hexorb';
+export type AppSlug =
+  | 'reactor'
+  | 'enchanted-rose'
+  | 'material-live-wallpaper'
+  | 'gangsters-paradise'
+  | 'hexorb'
+  | 'tiltwater';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -64,10 +70,26 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     metaDescription:
       'HexOrb is a 3D live wallpaper for Android: a glowing orb of hexagons that ripples at your touch, spins with your swipes and lights up when you plug in.',
   },
+  tiltwater: {
+    slug: 'tiltwater',
+    name: 'Tiltwater',
+    kind: 'Water Live Wallpaper',
+    packageId: 'com.briarebrothers.tiltwater',
+    shortDescription: 'A little pool filled to your battery level. Tilt your phone and it stays level.',
+    metaDescription:
+      'Tiltwater is a live wallpaper for Android: a little pool of water filled to your battery level that stays level with the real horizon as you tilt your phone.',
+  },
 };
 
 /** Display order for the sitemap. */
-export const appSlugs: AppSlug[] = ['enchanted-rose', 'reactor', 'material-live-wallpaper', 'hexorb', 'gangsters-paradise'];
+export const appSlugs: AppSlug[] = [
+  'enchanted-rose',
+  'reactor',
+  'material-live-wallpaper',
+  'hexorb',
+  'gangsters-paradise',
+  'tiltwater',
+];
 
 /** H1 and JSON-LD name, e.g. "Reactor 3D Live Wallpaper". */
 export const fullName = (app: WallpaperApp) => `${app.name} ${app.kind}`;
