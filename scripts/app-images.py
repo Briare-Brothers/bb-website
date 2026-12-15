@@ -97,6 +97,7 @@ SCREENSHOTS = {
                                  'phone-04-clock'),
     'hexorb': _shots('hexorb', 'phone-01-hero', 'phone-02-touch', 'phone-03-charging', 'phone-04-colors'),
     'tiltwater': _shots('tiltwater', 'phone-01-hero', 'phone-02-tilt', 'phone-03-touch', 'phone-06-station'),
+    'snowglobe': _shots('snowglobe', 'phone-01-hero', 'phone-02-table', 'phone-04-paris', 'phone-05-santa'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
