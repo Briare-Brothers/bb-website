@@ -9,7 +9,8 @@ export type AppSlug =
   | 'material-live-wallpaper'
   | 'gangsters-paradise'
   | 'hexorb'
-  | 'tiltwater';
+  | 'tiltwater'
+  | 'snowglobe';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -78,6 +79,15 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     shortDescription: 'A little pool filled to your battery level. Tilt your phone and it stays level.',
     metaDescription:
       'Tiltwater is a live wallpaper for Android: a little pool of water filled to your battery level that stays level with the real horizon as you tilt your phone.',
+  },
+  snowglobe: {
+    slug: 'snowglobe',
+    name: 'Snow Globe Worlds',
+    kind: 'Live Wallpaper',
+    packageId: 'com.briarebrothers.snowglobe',
+    shortDescription: 'Shake your phone and it snows. Ten 3D snow globes, from the Alps to Christmas.',
+    metaDescription:
+      'Snow Globe Worlds is a 3D live wallpaper for Android: shake your phone and the snow swirls through the liquid in the globe, then settles on the roofs and trees of ten little worlds.',
   },
 };
 
