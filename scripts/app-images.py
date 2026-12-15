@@ -20,7 +20,8 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 REPO = Path(__file__).resolve().parent.parent
-WORK = REPO.parent  # C:/Users/Briare Brothers/Work
+# C:/Users/Briare Brothers/Work: the repo's parent, or further up when run from a worktree
+WORK = next(p for p in REPO.parents if (p / 'marketing').is_dir())
 ICONS = WORK / 'marketing' / 'assets' / 'icons'
 FONTS = Path('C:/Windows/Fonts')
 
@@ -33,7 +34,7 @@ APPS = {
         'name': 'Reactor',
         'subtitle': '3D Live Wallpaper',
         'accent': (249, 115, 22),
-        'icon': WORK / 'reactor' / 'Store Listing' / '2026' / 'icon_512.png',
+        'icon': WORK / 'live-wallpapers' / 'reactor' / 'Store Listing' / '2026' / 'icon_512.png',
     },
     'enchanted-rose': {
         'name': 'Enchanted Rose',
@@ -65,13 +66,25 @@ APPS = {
         'accent': (30, 167, 189),
         'icon': ICONS / 'tiltwater-play.png',
     },
+    'snowglobe': {
+        'name': 'Snow Globe Worlds',
+        'subtitle': '3D Live Wallpaper',
+        'accent': (200, 32, 44),
+        'icon': WORK / 'live-wallpapers' / 'snowglobe' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
 }
 
 # Real screenshots, in gallery order (screen-1 first), from each app's Play store assets
 # (Work/<app>/Store Listing/2026/, made by Work/marketing/scripts/compose.py). Apps not
 # listed get placeholders.
+def _app_dir(slug):
+    # The wallpaper projects moved to Work/live-wallpapers on 2026-12-10
+    moved = WORK / 'live-wallpapers' / slug
+    return moved if moved.is_dir() else WORK / slug
+
+
 def _shots(slug, *names):
-    return [WORK / slug / 'Store Listing' / '2026' / 'play-screenshots' / f'{n}.png' for n in names]
+    return [_app_dir(slug) / 'Store Listing' / '2026' / 'play-screenshots' / f'{n}.png' for n in names]
 
 
 SCREENSHOTS = {
@@ -89,7 +102,7 @@ SCREENSHOTS = {
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
 # the wallpaper itself, where the icon-on-black fallback shows only the icon.
 def _feature(slug):
-    return WORK / slug / 'Store Listing' / '2026' / 'feature-graphic.png'
+    return _app_dir(slug) / 'Store Listing' / '2026' / 'feature-graphic.png'
 
 
 def font(name, size):
