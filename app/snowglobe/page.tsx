@@ -39,7 +39,7 @@ const features: Feature[] = [
       'Christmas tree: a snowy fir hung with glass baubles in a lit square',
       'Venice: gondolas on the water in front of the Campanile',
       'Rome: the Colosseum in winter',
-      'Neuschwanstein: a fairytale castle on its crag',
+      'Alpine castle: a fairytale castle on its crag',
     ],
   },
   {
@@ -64,7 +64,7 @@ const features: Feature[] = [
 
 const included: Included = {
   inApp: [
-    'The Alpine village globe, in both views',
+    'The Alpine village and Snowman globes, in both views',
     'Shaking, tapping and stirring',
     'Every background, base and glass',
     'Every setting',
@@ -76,12 +76,11 @@ const included: Included = {
     'London',
     'Venice',
     'Rome',
-    'Neuschwanstein',
+    'Alpine castle',
     "Santa's workshop",
-    'Snowman',
     'Christmas tree',
   ],
-  note: 'Any purchase unlocks all nine globes for good. No ads and no subscription.',
+  note: 'Any purchase unlocks all eight globes for good. No ads and no subscription.',
 };
 
 export default function SnowGlobePage() {

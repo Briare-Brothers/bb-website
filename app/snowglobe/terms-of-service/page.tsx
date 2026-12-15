@@ -48,8 +48,8 @@ export default function TermsOfServicePage() {
 
       <H2>Purchases</H2>
       <P>
-        The app is free. An optional in-app purchase supports its development and unlocks nine more snow globes: Paris,
-        New York, London, Venice, Rome, Neuschwanstein, Santa’s workshop, Snowman and Christmas tree. You pay what you want: the unlock screen offers several
+        The app is free. An optional in-app purchase supports its development and unlocks eight more snow globes: Paris,
+        New York, London, Venice, Rome, Alpine castle, Santa’s workshop and Christmas tree. You pay what you want: the unlock screen offers several
         prices, and any one of them unlocks the same things. It is a one-time purchase, not a subscription. The price
         is shown in Google Play before you buy. Purchases are made through Google Play under the{' '}
         <a href="https://play.google.com/about/play-terms/" className={linkClass}>

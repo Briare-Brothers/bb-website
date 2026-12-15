@@ -236,8 +236,8 @@ export default function PrivacyPolicyPage() {
 
       <H2>In-app purchases</H2>
       <P>
-        An optional one-time purchase supports the app and unlocks nine more snow globes: Paris, New York, London,
-        Venice, Rome, Neuschwanstein, Santa’s workshop, Snowman and Christmas tree. You choose what to pay from several prices, and any of them unlocks the same
+        An optional one-time purchase supports the app and unlocks eight more snow globes: Paris, New York, London,
+        Venice, Rome, Alpine castle, Santa’s workshop and Christmas tree. You choose what to pay from several prices, and any of them unlocks the same
         things. Google Play processes the purchase: the app never sees your payment details. The app asks Google Play on
         your phone which of its products you have bought, so that everything stays unlocked after a reinstall. Google’s
         handling of purchases is described in the{' '}
