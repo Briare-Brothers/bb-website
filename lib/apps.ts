@@ -1,4 +1,4 @@
-// The six live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The seven live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -99,6 +99,7 @@ export const appSlugs: AppSlug[] = [
   'hexorb',
   'gangsters-paradise',
   'tiltwater',
+  'snowglobe',
 ];
 
 /** H1 and JSON-LD name, e.g. "Reactor 3D Live Wallpaper". */
