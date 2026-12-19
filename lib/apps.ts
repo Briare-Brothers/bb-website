@@ -1,4 +1,4 @@
-// The seven live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The eight live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -10,7 +10,8 @@ export type AppSlug =
   | 'gangsters-paradise'
   | 'hexorb'
   | 'tiltwater'
-  | 'snowglobe';
+  | 'snowglobe'
+  | 'parallax-cube';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -89,6 +90,15 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     metaDescription:
       'Snow Globe Worlds is a 3D live wallpaper for Android: shake your phone and the snow swirls through the liquid in the globe, then settles on the roofs and trees of ten little worlds.',
   },
+  'parallax-cube': {
+    slug: 'parallax-cube',
+    name: 'Parallax Cube',
+    kind: 'Live Wallpaper',
+    packageId: 'com.space.parallaxcube',
+    shortDescription: '3D cubes that tilt with your phone, match your theme and glow as you charge.',
+    metaDescription:
+      "Parallax Cube is a 3D live wallpaper for Android: a wall of cubes that shifts in real depth as you tilt your phone, takes your theme's colors and glows up to your battery level as you charge.",
+  },
 };
 
 /** Display order for the sitemap. */
@@ -100,6 +110,7 @@ export const appSlugs: AppSlug[] = [
   'gangsters-paradise',
   'tiltwater',
   'snowglobe',
+  'parallax-cube',
 ];
 
 /** H1 and JSON-LD name, e.g. "Reactor 3D Live Wallpaper". */

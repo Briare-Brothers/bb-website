@@ -72,6 +72,12 @@ APPS = {
         'accent': (200, 32, 44),
         'icon': WORK / 'live-wallpapers' / 'snowglobe' / 'Store Listing' / '2026' / 'icon-512.png',
     },
+    'parallax-cube': {
+        'name': 'Parallax Cube',
+        'subtitle': 'Live Wallpaper',
+        'accent': (99, 102, 241),
+        'icon': ICONS / 'parallax-cube-play.png',
+    },
 }
 
 # Real screenshots, in gallery order (screen-1 first), from each app's Play store assets
@@ -98,6 +104,8 @@ SCREENSHOTS = {
     'hexorb': _shots('hexorb', 'phone-01-hero', 'phone-02-touch', 'phone-03-charging', 'phone-04-colors'),
     'tiltwater': _shots('tiltwater', 'phone-01-hero', 'phone-02-tilt', 'phone-03-touch', 'phone-06-station'),
     'snowglobe': _shots('snowglobe', 'phone-01-hero', 'phone-02-table', 'phone-04-paris', 'phone-05-santa'),
+    'parallax-cube': _shots('parallax-cube', 'phone-01-depth', 'phone-02-neon', 'phone-04-ripples',
+                            'phone-05-charging'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
