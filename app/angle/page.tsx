@@ -24,7 +24,7 @@ const features: Feature[] = [
     icon: Move3d,
     color: '#6366f1',
     title: 'Real parallax',
-    body: "The phone's sensors shift near and far angles by different amounts as you turn it.",
+    body: "The phone's sensors move near and far angles at different speeds.",
   },
   {
     icon: Palette,
