@@ -1,4 +1,4 @@
-// The eight live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The nine live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -11,7 +11,8 @@ export type AppSlug =
   | 'hexorb'
   | 'tiltwater'
   | 'snowglobe'
-  | 'parallax-cube';
+  | 'parallax-cube'
+  | 'angle';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -99,6 +100,15 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     metaDescription:
       "Parallax Cube is a 3D live wallpaper for Android: a wall of cubes that shifts in real depth as you tilt your phone, takes your theme's colors and glows up to your battery level as you charge.",
   },
+  angle: {
+    slug: 'angle',
+    name: 'Angle',
+    kind: 'Live Wallpaper',
+    packageId: 'com.space.angle',
+    shortDescription: 'Fly through glowing angles of light, with real depth as you turn your phone.',
+    metaDescription:
+      'Angle is a 3D live wallpaper for Android: fly through angles of light that come into focus, blur as they pass and shift in real depth as you turn your phone. Eight color themes.',
+  },
 };
 
 /** Display order for the sitemap. */
@@ -111,6 +121,7 @@ export const appSlugs: AppSlug[] = [
   'tiltwater',
   'snowglobe',
   'parallax-cube',
+  'angle',
 ];
 
 /** H1 and JSON-LD name, e.g. "Reactor 3D Live Wallpaper". */
