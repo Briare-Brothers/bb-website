@@ -1,4 +1,4 @@
-// The nine live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The eleven live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -12,7 +12,9 @@ export type AppSlug =
   | 'tiltwater'
   | 'snowglobe'
   | 'parallax-cube'
-  | 'angle';
+  | 'angle'
+  | 'pinpoint'
+  | 'dunefield';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -109,9 +111,27 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     metaDescription:
       'Angle is a 3D live wallpaper for Android: fly through angles of light that come into focus, blur as they pass and shift in real depth as you turn your phone. Eight color themes.',
   },
+  pinpoint: {
+    slug: 'pinpoint',
+    name: 'Pinpoint',
+    kind: '3D Live Wallpaper',
+    packageId: 'com.briarebrothers.pinpoint',
+    shortDescription: 'A wall of metal pins that dents under your finger, ripples and springs back.',
+    metaDescription:
+      'Pinpoint is a 3D live wallpaper for Android: a wall of metal pins that sinks under your finger, ripples when you double-tap, catches the light as you tilt and fills up as you charge.',
+  },
+  dunefield: {
+    slug: 'dunefield',
+    name: 'Dunefield',
+    kind: 'Live Wallpaper',
+    packageId: 'com.briarebrothers.dunefield',
+    shortDescription: 'Living sand dunes from above, in time lapse. You set the wind and the rain.',
+    metaDescription:
+      'Dunefield is a live wallpaper for Android: sand dunes seen from above in time lapse, built, moved and split by winds you set, with plants that come and go with the rain.',
+  },
 };
 
-/** Display order for the sitemap. */
+/** Display order for the sitemap. Pinpoint and Dunefield join it once they are live on Google Play. */
 export const appSlugs: AppSlug[] = [
   'enchanted-rose',
   'reactor',

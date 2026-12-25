@@ -84,6 +84,18 @@ APPS = {
         'accent': (56, 189, 248),
         'icon': ICONS / 'angle-live-wallpaper-play.png',
     },
+    'pinpoint': {
+        'name': 'Pinpoint',
+        'subtitle': '3D Live Wallpaper',
+        'accent': (192, 38, 211),
+        'icon': WORK / 'live-wallpapers' / 'pinpoint' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
+    'dunefield': {
+        'name': 'Dunefield',
+        'subtitle': 'Live Wallpaper',
+        'accent': (180, 83, 9),
+        'icon': WORK / 'live-wallpapers' / 'dunefield' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
 }
 
 # Project folders that aren't named after the slug
@@ -117,6 +129,8 @@ SCREENSHOTS = {
     'parallax-cube': _shots('parallax-cube', 'phone-01-depth', 'phone-02-neon', 'phone-04-ripples',
                             'phone-05-charging'),
     'angle': _shots('angle', 'phone-01-hero', 'phone-03-glass', 'phone-05-focus', 'phone-07-angle'),
+    'pinpoint': _shots('pinpoint', 'phone-01-hero', 'phone-03-neon', 'phone-05-charge', 'phone-04-gold'),
+    'dunefield': _shots('dunefield', 'phone-01-hero', 'phone-02-lagoons', 'phone-04-winds', 'phone-05-red'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
