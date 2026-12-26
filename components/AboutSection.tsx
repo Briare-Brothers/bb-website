@@ -59,7 +59,7 @@ export default function AboutSection() {
               { label: 'Structure', value: 'Wyoming LLC' },
               { label: 'Team', value: '2 founders' },
               { label: 'Funding', value: 'Bootstrapped' },
-              { label: 'Products', value: '9 shipped' },
+              { label: 'Products', value: '11 shipped' },
               { label: 'North Star', value: '$1M revenue' },
             ].map((item, i) => (
               <motion.div
