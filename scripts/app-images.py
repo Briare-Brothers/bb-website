@@ -78,15 +78,25 @@ APPS = {
         'accent': (99, 102, 241),
         'icon': ICONS / 'parallax-cube-play.png',
     },
+    'angle': {
+        'name': 'Angle',
+        'subtitle': 'Live Wallpaper',
+        'accent': (56, 189, 248),
+        'icon': ICONS / 'angle-live-wallpaper-play.png',
+    },
 }
+
+# Project folders that aren't named after the slug
+FOLDERS = {'angle': 'angle-live-wallpaper'}
 
 # Real screenshots, in gallery order (screen-1 first), from each app's Play store assets
 # (Work/<app>/Store Listing/2026/, made by Work/marketing/scripts/compose.py). Apps not
 # listed get placeholders.
 def _app_dir(slug):
+    folder = FOLDERS.get(slug, slug)
     # The wallpaper projects moved to Work/live-wallpapers on 2026-12-10
-    moved = WORK / 'live-wallpapers' / slug
-    return moved if moved.is_dir() else WORK / slug
+    moved = WORK / 'live-wallpapers' / folder
+    return moved if moved.is_dir() else WORK / folder
 
 
 def _shots(slug, *names):
@@ -106,6 +116,7 @@ SCREENSHOTS = {
     'snowglobe': _shots('snowglobe', 'phone-01-hero', 'phone-02-table', 'phone-04-paris', 'phone-05-santa'),
     'parallax-cube': _shots('parallax-cube', 'phone-01-depth', 'phone-02-neon', 'phone-04-ripples',
                             'phone-05-charging'),
+    'angle': _shots('angle', 'phone-01-hero', 'phone-03-glass', 'phone-05-focus', 'phone-07-angle'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
