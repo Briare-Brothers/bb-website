@@ -30,7 +30,7 @@ export default function TermsOfServicePage() {
         <span className="gradient-text">Terms of Service</span>
       </h1>
       <p className="text-zinc-400">Gangsters Paradise live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective November 13, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 28, 2026</p>
 
       <P>
         These terms apply to Gangsters Paradise (“the app”), a live wallpaper for Android published by Briare Brothers
@@ -56,6 +56,14 @@ export default function TermsOfServicePage() {
       <P>
         The app may change over time. We may add, change or retire scenes, props, settings or other features, for
         example to keep the app working on new versions of Android or to meet Google Play’s rules.
+      </P>
+
+      <H2>Donations</H2>
+      <P>
+        The app is free. Versions with a “Support the developer” button in the settings offer optional one-time
+        donations, sold through Google Play as in-app purchases, that support the developer. They don’t unlock anything,
+        and they aren’t charitable donations. The price is shown before you buy, and refunds follow Google Play’s refund
+        policies. Each donation can be made once per Google account.
       </P>
 
       <H2>What the app shows</H2>
@@ -95,7 +103,8 @@ export default function TermsOfServicePage() {
       <H2>Limitation of liability</H2>
       <P>
         To the extent the law allows, Briare Brothers is not liable for indirect or consequential losses arising from
-        your use of the app, and our total liability to you is limited to the amount you paid for the app, if any.
+        your use of the app, and our total liability to you is limited to the amount you paid for the app or
+        its optional donations, if any.
         Nothing in these terms limits liability that can’t be limited by law, or your statutory rights as a consumer,
         including your rights under the consumer protection laws of the European Economic Area and the United Kingdom.
       </P>

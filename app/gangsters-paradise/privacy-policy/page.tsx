@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Gangsters Paradise Privacy Policy',
   description:
-    'Privacy policy for the Gangsters Paradise live wallpaper for Android by Briare Brothers. Version 3.0 has no internet access and collects nothing. Versions with a “Share anonymous usage data” switch send crash reports to Sentry and usage data to Google Analytics for Firebase, and that switch turns both off.',
+    'Privacy policy for the Gangsters Paradise live wallpaper for Android by Briare Brothers. Version 3.0 has no internet access and collects nothing. Versions with a “Share anonymous usage data” switch send crash reports to Sentry and usage data to Google Analytics for Firebase, and that switch turns both off. Versions with a “Support the developer” button offer optional donations, which Google Play handles.',
   alternates: {
     canonical: 'https://www.briarebrothers.com/gangsters-paradise/privacy-policy',
   },
@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Gangsters Paradise live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective November 27, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 28, 2026</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Version 3.0 of Gangsters Paradise has no access to
@@ -44,8 +44,10 @@ export default function PrivacyPolicyPage() {
         data” switch at the bottom of the settings screen send a crash report when something goes wrong, and usage data:
         how long the wallpaper is on screen each day, which settings you choose and which of the app’s screens you open.
         Both carry a random ID for your copy of the app instead of anything that names you, and that one switch turns
-        both off. Nothing the app sends includes your name, contacts, precise location or advertising ID. The app has
-        no ads, accounts or purchases, and we never sell your information.
+        both off. Nothing the app sends includes your name, contacts, precise location or advertising ID. Versions with
+        a “Support the developer” button in the settings also offer optional donations, which Google Play handles: the
+        app never sees your payment details, and Google’s billing component in the app sends Google its own logs. The
+        app has no ads or accounts, and we never sell your information.
       </p>
 
       <H2>Who we are</H2>
@@ -64,12 +66,14 @@ export default function PrivacyPolicyPage() {
         Version 3.0 collects nothing: it doesn’t request Android’s internet permission, so it cannot send or receive
         data. Versions with a “Share anonymous usage data” switch collect crash and error reports, which they send to
         Sentry, the crash-reporting service we use, and usage data, which they send to Google Analytics for Firebase.
-        Both are described below, under “Crash reports” and “Usage data”. The app has:
+        Both are described below, under “Crash reports” and “Usage data”. Versions with a “Support the developer” button
+        in the settings also offer optional donations through Google Play, and what they exchange with Google is
+        described under “Donations” below. The app has:
       </P>
       <Ul>
         <li>no user accounts or sign-in;</li>
         <li>no advertising and no advertising ID;</li>
-        <li>no in-app purchases;</li>
+        <li>no in-app purchases other than the optional donations;</li>
         <li>no server of its own.</li>
       </Ul>
 
@@ -157,8 +161,12 @@ export default function PrivacyPolicyPage() {
           wallpaper, or replace it with another one.
         </li>
         <li>
-          <strong className={strongClass}>The app’s own screens:</strong> when you open the app’s launcher screen or
-          settings screen, and for how long.
+          <strong className={strongClass}>The app’s own screens:</strong> when you open the app’s launcher screen,
+          settings screen or, in versions that have one, donation screen, and for how long.
+        </li>
+        <li>
+          <strong className={strongClass}>Donations:</strong> in versions with a “Support the developer” button, Google
+          Analytics can automatically record a completed donation with its product ID, name and price.
         </li>
         <li>
           <strong className={strongClass}>Details Google Analytics adds:</strong> a random app-instance ID that Google
@@ -169,8 +177,9 @@ export default function PrivacyPolicyPage() {
         </li>
       </Ul>
       <P>
-        Usage data never includes your name, email address, Google account, contacts, files, photos, precise location
-        or advertising ID, or anything you do in other apps. The app doesn’t request the advertising ID permission, and
+        Usage data never includes your name, email address, Google account, contacts, files, photos, precise location,
+        advertising ID or payment details, or anything you do in other apps. The app doesn’t request the advertising ID
+        permission, and
         Google Analytics’ advertising features are off.
       </P>
       <P>
@@ -192,6 +201,37 @@ export default function PrivacyPolicyPage() {
         together: the app stops counting and sends nothing more to Google Analytics or to Sentry, and crash reports
         waiting on your phone stay unsent. Turning it back on starts both again. Turning it off doesn’t delete what was
         already sent; “Your rights and deleting your data” below says how to ask us to.
+      </P>
+
+      <H2>Donations</H2>
+      <P>
+        Versions with a “Support the developer” button in the settings offer eight optional donations. They don’t unlock
+        anything: everything in the wallpaper is free. They’re sold through Google Play: the purchase, the payment and
+        any refund are handled entirely by Google, under the{' '}
+        <a href="https://policies.google.com/privacy" className={linkClass}>
+          Google privacy policy
+        </a>
+        . The app never sees your card or other payment details.
+      </P>
+      <P>
+        Each time the app starts, including when Android starts the wallpaper, it asks the Google Play Store app on your
+        phone which donations your Google account has made. It also asks when you open, return to or close the donation
+        screen. While the app keeps running, it also asks again later when a check fails, for as long as a donation is
+        pending or hasn’t been confirmed, and for three days after Google Play’s purchase screen opens. It does this
+        whether or not you have donated. This is how the app confirms each donation to Google Play, as Google requires,
+        and how the donation screen knows which ones you have made. The app doesn’t save the answers. The “Share
+        anonymous usage data” switch doesn’t turn these checks off.
+      </P>
+      <P>
+        Apart from what usage data records about donations, which that switch turns off, the app sends nothing about
+        them to us, and it has no server of its own. Your purchase record is kept by Google, and you can see it in your
+        Google Play order history. As the seller, we can look up orders in our Google Play Console, and we do so only to
+        handle refunds and support requests.
+      </P>
+      <P>
+        For the donations, the app includes the Google Play Billing Library, Google’s component for selling in-app
+        products. Besides talking to the Google Play Store app, the library sends Google its own logs. These go to
+        Google, not to us, and Google handles them under its privacy policy.
       </P>
 
       <H2>Settings stored on your device</H2>
@@ -234,17 +274,23 @@ export default function PrivacyPolicyPage() {
         Version 3.0 declares only the private permissions Android requires for its own wallpaper service. Versions with
         the “Share anonymous usage data” switch also request internet access and seeing whether the phone is online,
         for crash reports and usage data, and two permissions for Google Analytics: one to keep the phone awake for a
-        moment so it can finish sending, and Google Play’s install referrer permission, which lets it ask Google Play how
-        the app was installed. The app requests no permission that gives access to your contacts, location, camera,
+        moment so it can finish sending, and Google Play’s install referrer permission, which lets it ask Google Play
+        how the app was installed. Versions with a “Support the developer” button in the settings also request Google
+        Play’s billing permission and declare that they look for Google Play’s billing service on your phone, and
+        Google’s billing component uses internet access and the online check for its logs. The app requests no
+        permission that gives access to your contacts, location, camera,
         microphone or files.
       </P>
 
       <H2>Third parties</H2>
       <P>
-        The app is distributed through Google Play. Google may collect information about downloads, installs and
-        crashes under its own privacy policy. Versions with the “Share anonymous usage data” switch include Sentry and
+        The app is distributed through Google Play. Google may collect information about downloads, installs, purchases
+        and crashes under its own privacy policy. Versions with the “Share anonymous usage data” switch include Sentry
+        and
         Google Analytics for Firebase, described under “Crash reports” and “Usage data” above, which handle data for us
-        as our service providers. The app is built with the Unity engine, with Unity’s analytics, advertising and
+        as our service providers. Versions with a “Support the developer” button in the settings also include the Google
+        Play Billing Library, described under “Donations” above. The app is built with the Unity engine, with Unity’s
+        analytics, advertising and
         purchasing services switched off, and we share nothing with other companies.
       </P>
 
@@ -252,7 +298,9 @@ export default function PrivacyPolicyPage() {
       <P>
         The app is not directed at children under 13. It depicts firearms, alcohol and tobacco and is rated accordingly
         on Google Play. It collects nothing from anyone beyond the crash reports and usage data described above, which
-        contain no name, contact details or advertising ID, whoever is using the phone.
+        contain no name, contact details or advertising ID, whoever is using the phone. Versions with a “Support the
+        developer” button in the settings also exchange with Google what donations need, described under “Donations”
+        above. Donations are made through Google Play, under the Google account’s own settings.
       </P>
 
       <H2>Your rights and deleting your data</H2>
@@ -261,8 +309,9 @@ export default function PrivacyPolicyPage() {
         usage data” switch, we hold two kinds of information: crash reports, which Sentry deletes after at most 90
         days, and usage data, which we delete after at most 14 months. Neither contains your name or contact details,
         so we usually can’t tell which records came from you. If you email us your phone’s model and roughly when you
-        used the app or when it crashed, we will delete the matching crash reports and usage data within 30 days. To
-        stop sending either, turn off “Share anonymous usage data” in the settings. To remove the settings, IDs, usage
+        used the app or when it crashed, we will delete the matching crash reports and usage data within 30 days.
+        Records of donations are kept by Google, as described under “Donations” above. To stop sending either, turn off
+        “Share anonymous usage data” in the settings. To remove the settings, IDs, usage
         counts and waiting reports stored on your device, clear the app’s data in Android’s settings or uninstall the
         app.
       </P>
