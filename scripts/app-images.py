@@ -52,7 +52,7 @@ APPS = {
         'name': 'Gangsters Paradise',
         'subtitle': 'Live Wallpaper',
         'accent': (217, 119, 6),
-        'icon': ICONS / 'gangsters-paradise-play.png',
+        'icon': WORK / 'live-wallpapers' / 'gangsters-paradise' / 'Store Listing' / '2026' / 'icon-512.png',
     },
     'hexorb': {
         'name': 'HexOrb',
