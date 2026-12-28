@@ -1,7 +1,9 @@
 import Link from 'next/link';
 
+// `short` is the header label on phone-width screens, where the full labels don't fit in one row.
 const sectionLinks = [
-  { name: 'Terms of Service', href: '/mtgdb/terms-of-service' },
+  { name: 'Privacy Policy', short: 'Privacy', href: '/mtgdb/privacy-policy' },
+  { name: 'Terms of Service', short: 'Terms', href: '/mtgdb/terms-of-service' },
 ];
 
 export default function MtgdbLayout({
@@ -21,14 +23,15 @@ export default function MtgdbLayout({
             <span className="hidden sm:inline font-semibold text-white tracking-tight">Briare Brothers</span>
           </Link>
 
-          <nav className="flex items-center gap-5 text-sm text-zinc-400">
+          <nav className="flex items-center gap-4 sm:gap-5 text-sm text-zinc-400">
             {sectionLinks.map((link) => (
               <Link
-                key={link.name}
+                key={link.href}
                 href={link.href}
                 className="whitespace-nowrap hover:text-white transition-colors duration-200"
               >
-                {link.name}
+                <span className="sm:hidden">{link.short}</span>
+                <span className="hidden sm:inline">{link.name}</span>
               </Link>
             ))}
           </nav>
@@ -47,12 +50,12 @@ export default function MtgdbLayout({
             <span className="text-zinc-700 text-sm">· Wyoming LLC · 2025</span>
           </div>
 
-          <div className="flex items-center gap-6 text-sm text-zinc-600">
-            <Link href="/" className="hover:text-white transition-colors">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-zinc-600">
+            <Link href="/" className="whitespace-nowrap hover:text-white transition-colors">
               Home
             </Link>
             {sectionLinks.map((link) => (
-              <Link key={link.name} href={link.href} className="hover:text-white transition-colors">
+              <Link key={link.href} href={link.href} className="whitespace-nowrap hover:text-white transition-colors">
                 {link.name}
               </Link>
             ))}
