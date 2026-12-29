@@ -131,7 +131,7 @@ export const apps: Record<AppSlug, WallpaperApp> = {
   },
 };
 
-/** Display order for the sitemap. Pinpoint and Dunefield join it once they are live on Google Play. */
+/** Display order for the home card and the sitemap. An app joins it once it is live on Google Play. */
 export const appSlugs: AppSlug[] = [
   'enchanted-rose',
   'reactor',
@@ -142,6 +142,8 @@ export const appSlugs: AppSlug[] = [
   'snowglobe',
   'parallax-cube',
   'angle',
+  'pinpoint',
+  'dunefield',
 ];
 
 /** H1 and JSON-LD name, e.g. "Reactor 3D Live Wallpaper". */

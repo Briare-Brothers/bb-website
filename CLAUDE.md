@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Marketing site for Briare Brothers. A Next.js 14 App Router site exported as static HTML: a one-page home route with a Three.js background and framer-motion reveals, plus static landing and legal pages for the nine live wallpapers under `/reactor`, `/enchanted-rose`, `/material-live-wallpaper`, `/hexorb`, `/gangsters-paradise`, `/tiltwater`, `/snowglobe`, `/parallax-cube` and `/angle`. Node 20 is pinned in `.node-version` and `netlify.toml`.
+Marketing site for Briare Brothers. A Next.js 14 App Router site exported as static HTML: a one-page home route with a Three.js background and framer-motion reveals, plus static landing and legal pages for the eleven live wallpapers under `/reactor`, `/enchanted-rose`, `/material-live-wallpaper`, `/hexorb`, `/gangsters-paradise`, `/tiltwater`, `/snowglobe`, `/parallax-cube`, `/angle`, `/pinpoint` and `/dunefield`. Node 20 is pinned in `.node-version` and `netlify.toml`.
 
 ## Commands
 
@@ -54,7 +54,7 @@ Snow Globe Worlds (`app/snowglobe/`, added 2026-12-15 before its Play release) h
 - `description` and `keywords` in the `metadata` export in `app/layout.tsx`
 - for a live wallpaper, its entry in `lib/apps.ts`, its folder under `app/` and its images under `public/apps/`
 
-"Products Shipped" counts the cards marked LIVE (8 on 2026-11-20: Aboyeur, the Live Wallpaper SDK, MTGDB and the five wallpapers; 9 with Tiltwater; 11 with Snow Globe Worlds and Parallax Cube on 2026-12-19; 12 with Angle on 2026-12-24). The wallpapers still count one each, though they share a single card since 2026-12-09. Before then it counted every card, in development or not.
+"Products Shipped" counts the cards marked LIVE (8 on 2026-11-20: Aboyeur, the Live Wallpaper SDK, MTGDB and the five wallpapers; 9 with Tiltwater; 11 with Snow Globe Worlds and Parallax Cube on 2026-12-19; 12 with Angle on 2026-12-24; 14 with Pinpoint and Dunefield on 2026-12-28). The wallpapers still count one each, though they share a single card since 2026-12-09. Before then it counted every card, in development or not.
 
 The Aboyeur order count is duplicated the same way: it appears in the Hero "Orders Processed" stat and twice in the Aboyeur entry in `ProductsSection.tsx` (the `description` text and `metric.value`). Update all three together.
 
