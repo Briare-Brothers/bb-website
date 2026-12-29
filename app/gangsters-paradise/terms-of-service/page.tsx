@@ -30,7 +30,7 @@ export default function TermsOfServicePage() {
         <span className="gradient-text">Terms of Service</span>
       </h1>
       <p className="text-zinc-400">Gangsters Paradise live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 28, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 29, 2026</p>
 
       <P>
         These terms apply to Gangsters Paradise (“the app”), a live wallpaper for Android published by Briare Brothers
