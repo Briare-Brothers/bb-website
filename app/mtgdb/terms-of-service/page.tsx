@@ -36,8 +36,8 @@ export default function TermsOfServicePage() {
 
       <P>
         These terms apply to MTGDB (“the app”), a Magic: The Gathering card database, collection tracker and deck
-        builder for Android and iOS published by Briare Brothers (“we”, “us”) as Space Cadet Apps, and to the MTGDB Pro
-        purchase. By installing or using the app you agree to them. If you don’t agree, please uninstall the app.
+        builder for Android and iOS published by Briare Brothers (“we”, “us”), and to the MTGDB Pro purchase. By
+        installing or using the app you agree to them. If you don’t agree, please uninstall the app.
       </P>
 
       <H2>Using the app</H2>
@@ -184,7 +184,7 @@ export default function TermsOfServicePage() {
       <H2>Privacy</H2>
       <P>
         How the app handles information is described in its{' '}
-        <a href="https://spacecadetapps.com/mtgdb/privacy_policy.html" className={linkClass}>
+        <a href="/mtgdb/privacy-policy" className={linkClass}>
           Privacy Policy
         </a>
         .
