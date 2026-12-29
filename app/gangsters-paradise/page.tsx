@@ -50,7 +50,7 @@ const features: Feature[] = [
 
 const included: Included = {
   inApp: ['Both hideouts', 'Every prop: the drink, smoke, gun and ashtray', 'Every setting'],
-  note: 'No ads and no in-app purchases.',
+  note: "No ads. Optional donations support the developer and don't unlock anything.",
 };
 
 export default function GangstersParadisePage() {
