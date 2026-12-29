@@ -8,10 +8,12 @@ import {
   fullName,
   iconPath,
   ogImagePath,
+  playListingUrl,
   playUrl,
   privacyPath,
   screenshotPaths,
   termsPath,
+  type PlayLinkPlace,
   type WallpaperApp,
 } from '@/lib/apps';
 
@@ -84,8 +86,8 @@ function jsonLd(app: WallpaperApp) {
     description: app.metaDescription,
     operatingSystem: 'Android',
     applicationCategory: 'LifestyleApplication',
-    url: playUrl(app),
-    installUrl: playUrl(app),
+    url: playListingUrl(app),
+    installUrl: playListingUrl(app),
     image: `${SITE_URL}${iconPath(app)}`,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     publisher: { '@type': 'Organization', name: 'Briare Brothers', url: SITE_URL },
@@ -94,10 +96,10 @@ function jsonLd(app: WallpaperApp) {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
-function PlayButton({ app }: { app: WallpaperApp }) {
+function PlayButton({ app, place }: { app: WallpaperApp; place: PlayLinkPlace }) {
   return (
     <a
-      href={playUrl(app)}
+      href={playUrl(app, place)}
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white text-black font-semibold hover:bg-zinc-200 transition-colors duration-200"
@@ -158,7 +160,7 @@ export default function AppLanding({ app, intro, features, included, privacy, ap
           <p className="text-zinc-500 max-w-2xl mx-auto mb-10 leading-relaxed">{intro}</p>
 
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <PlayButton app={app} />
+            <PlayButton app={app} place="landing_top" />
             <a
               href="#whats-included"
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-white/10 text-zinc-300 font-medium hover:bg-white/[0.04] hover:border-white/20 transition-all duration-200"
@@ -294,7 +296,7 @@ export default function AppLanding({ app, intro, features, included, privacy, ap
               <p className="text-sm text-zinc-500 leading-relaxed">{app.shortDescription}</p>
             </div>
             <div>
-              <PlayButton app={app} />
+              <PlayButton app={app} place="landing_bottom" />
             </div>
           </div>
           <div className="card p-6 md:p-8 flex flex-col justify-between gap-6">

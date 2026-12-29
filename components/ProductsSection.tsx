@@ -128,7 +128,7 @@ const products: Product[] = [
     size: 'small',
     github: null,
     link: 'https://apps.apple.com/us/app/mtgdb-mtg-card-database/id1515425814',
-    linkAndroid: 'https://play.google.com/store/apps/details?id=com.space.mtgdb',
+    linkAndroid: playUrl({ packageId: 'com.space.mtgdb' }, 'home_list'),
     metric: { value: '10K+', label: 'downloads' },
   },
 ];
@@ -236,7 +236,7 @@ export default function ProductsSection() {
                           </span>
                         </Link>
                         <a
-                          href={playUrl(app)}
+                          href={playUrl(app, 'home_list')}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="p-2 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.06] transition-colors shrink-0"

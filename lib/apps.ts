@@ -149,7 +149,21 @@ export const appSlugs: AppSlug[] = [
 /** H1 and JSON-LD name, e.g. "Reactor 3D Live Wallpaper". */
 export const fullName = (app: WallpaperApp) => `${app.name} ${app.kind}`;
 
-export const playUrl = (app: WallpaperApp) => `https://play.google.com/store/apps/details?id=${app.packageId}`;
+/** The plain Play listing address, for search engines (JSON-LD). For a link people tap, use playUrl. */
+export const playListingUrl = (app: Pick<WallpaperApp, 'packageId'>) =>
+  `https://play.google.com/store/apps/details?id=${app.packageId}`;
+
+/** Where on the site a Play link sits. It shows up as the campaign of the installs it brings. */
+export type PlayLinkPlace = 'landing_top' | 'landing_bottom' | 'home_list';
+
+/**
+ * A Play link for people to tap. Google Play passes the referrer to the installed app, whose analytics
+ * then count the install as "briarebrothers.com / website" instead of "(direct)".
+ */
+export const playUrl = (app: Pick<WallpaperApp, 'packageId'>, place: PlayLinkPlace) => {
+  const referrer = `utm_source=briarebrothers.com&utm_medium=website&utm_campaign=${place}`;
+  return `${playListingUrl(app)}&referrer=${encodeURIComponent(referrer)}`;
+};
 
 export const appPath = (app: WallpaperApp) => `/${app.slug}`;
 export const privacyPath = (app: WallpaperApp) => `/${app.slug}/privacy-policy`;
