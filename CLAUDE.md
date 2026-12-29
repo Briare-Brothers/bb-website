@@ -11,14 +11,14 @@ Marketing site for Briare Brothers. A Next.js 14 App Router site exported as sta
 ```bash
 npm install
 npm run dev        # http://localhost:3000
-npm run build      # static export -> out/
+npm run build      # static export -> out/, then scripts/check-play-links.mjs
 npx serve out      # preview the production build
 npm run lint
 ```
 
 - `npm start` does not work. Next 14 refuses `next start` when `output: 'export'` is set in `next.config.mjs`. Serve `out/` with a static server instead.
 - `npm run lint` has no committed ESLint config, so the first run prompts interactively to create one. Don't rely on it in non-interactive sessions.
-- There are no tests. `npm run build` is the only verification step.
+- There are no tests. `npm run build`, with its Play link check, is the only verification step.
 
 ## Architecture
 
@@ -37,6 +37,7 @@ MTGDB (`app/mtgdb/`) has only its legal pages too, with a self-contained `layout
 Snow Globe Worlds (`app/snowglobe/`, added 2026-12-15 before its Play release) has its landing page, privacy policy and terms, and an entry in `lib/apps.ts` with images under `public/apps/snowglobe/`, and its slug was added to `appSlugs` when the app went live on Google Play (2026-12-15). The counts listed below were raised for it on 2026-12-19, together with Parallax Cube's.
 
 - `lib/apps.ts` holds the facts shared by the landing pages, layouts, `app/sitemap.ts` and the home cards: slug, name, package, short and meta descriptions, and the URL helpers (Play URL, legal paths, image paths).
+- **Google Play links carry a tag** (since 2026-12-29), so installs from the site can be counted: `playUrl(app, place)` adds a `referrer` with `utm_source=briarebrothers.com`, `utm_medium=website` and the button's place as `utm_campaign` (`landing_top`, `landing_bottom` or `home_list`). `playListingUrl(app)` is the plain address, for the JSON-LD only. `npm run build` ends with `scripts/check-play-links.mjs`, which fails the build if any exported page links to a Play listing without the tag. Don't rename the values: that would split an app's install history.
 - `components/AppLanding.tsx` renders every landing page and builds its `metadata` (title, description, canonical, Open Graph, Twitter card) and its `SoftwareApplication` JSON-LD. Each `app/<slug>/page.tsx` passes only that app's copy (intro, features, what's included), taken from section 2 of `Work/<app>/Store Listing/2026/play-listing.md`. Keep "free", "best", "#1", third-party brands and film names out of it.
 - Images live in `public/apps/<slug>/` under fixed names: `icon.png` (512), `screen-1.jpg` to `screen-4.jpg` (1080 × 1920, JPEG quality 82) and `og.jpg` (1200 × 630). Replace a file to change an image; no code change is needed. `scripts/app-images.py` rebuilds them: it converts the screenshots listed in its `SCREENSHOTS` map, writes a placeholder (dark gradient with the app name) for apps not listed where no file exists yet, and draws `og.jpg` from the icon.
 - `app/sitemap.ts` and `app/robots.ts` use `dynamic = 'force-static'`, so the export writes `out/sitemap.xml` and `out/robots.txt`. The sitemap lists the home page and every app's three pages from `lib/apps.ts`.
