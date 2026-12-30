@@ -1,4 +1,4 @@
-// The eleven live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The thirteen live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -14,7 +14,9 @@ export type AppSlug =
   | 'parallax-cube'
   | 'angle'
   | 'pinpoint'
-  | 'dunefield';
+  | 'dunefield'
+  | 'geartrain'
+  | 'tonights-moon';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -128,6 +130,24 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     shortDescription: 'Living sand dunes from above, in time lapse. You set the wind and the rain.',
     metaDescription:
       'Dunefield is a live wallpaper for Android: sand dunes seen from above in time lapse, built, moved and split by winds you set, with plants that come and go with the rain.',
+  },
+  geartrain: {
+    slug: 'geartrain',
+    name: 'Geartrain',
+    kind: 'Watch Live Wallpaper',
+    packageId: 'com.briarebrothers.geartrain',
+    shortDescription: 'A mechanical watch movement that keeps the real time. Every gear truly turns.',
+    metaDescription:
+      'Geartrain is a live wallpaper for Android: a mechanical watch movement that keeps the real time, with a tourbillon, a power gauge that shows your battery, and five finishes.',
+  },
+  'tonights-moon': {
+    slug: 'tonights-moon',
+    name: 'Tonight’s Moon',
+    kind: 'Live Wallpaper',
+    packageId: 'com.briarebrothers.tonightsmoon',
+    shortDescription: 'The real Moon, right now: true phase, real craters and shadows, five styles.',
+    metaDescription:
+      'Tonight’s Moon is a live wallpaper for Android: the Moon as it is right now, with its true phase, shadows cast by its real terrain, real lunar eclipses and five styles.',
   },
 };
 

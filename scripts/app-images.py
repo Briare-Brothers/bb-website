@@ -96,6 +96,18 @@ APPS = {
         'accent': (180, 83, 9),
         'icon': WORK / 'live-wallpapers' / 'dunefield' / 'Store Listing' / '2026' / 'icon-512.png',
     },
+    'geartrain': {
+        'name': 'Geartrain',
+        'subtitle': 'Watch Live Wallpaper',
+        'accent': (176, 106, 72),
+        'icon': WORK / 'live-wallpapers' / 'geartrain' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
+    'tonights-moon': {
+        'name': "Tonight's Moon",
+        'subtitle': 'Live Wallpaper',
+        'accent': (61, 79, 138),
+        'icon': WORK / 'live-wallpapers' / 'tonights-moon' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
 }
 
 # Project folders that aren't named after the slug
@@ -131,6 +143,8 @@ SCREENSHOTS = {
     'angle': _shots('angle', 'phone-01-hero', 'phone-03-glass', 'phone-05-focus', 'phone-07-angle'),
     'pinpoint': _shots('pinpoint', 'phone-01-hero', 'phone-03-neon', 'phone-05-charge', 'phone-04-gold'),
     'dunefield': _shots('dunefield', 'phone-01-hero', 'phone-02-lagoons', 'phone-04-winds', 'phone-05-red'),
+    'geartrain': _shots('geartrain', 'phone-01-hero', 'phone-02-tourbillon', 'phone-06-lifted', 'phone-05-finishes'),
+    'tonights-moon': _shots('tonights-moon', 'phone-01-hero', 'phone-03-crater', 'phone-04-eclipse', 'phone-07-paper'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
