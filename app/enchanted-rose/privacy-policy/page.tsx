@@ -343,6 +343,7 @@ export default function PrivacyPolicyPage() {
       <P>
         Version 5.2 also offers optional in-app purchases through Google Play, the same unlock and donations that
         version 6.0.1 sells. Google Play processes those purchases, and the app never sees your payment details.
+        RevenueCat keeps track of them for us too, as described under “In-app purchases” above.
       </P>
       <P>
         Version 6.0 removes all of these services, the purchases included, so all of its settings are free. Updating to

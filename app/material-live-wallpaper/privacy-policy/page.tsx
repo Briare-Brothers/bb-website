@@ -316,7 +316,7 @@ export default function PrivacyPolicyPage() {
       <H2>Your rights and deleting your data</H2>
       <P>
         Version 3.0 itself sends us no information about you, so for it we hold only the records of sales described
-        below. For versions with the “Share anonymous usage data” switch, we hold three kinds of information: crash
+        above. For versions with the “Share anonymous usage data” switch, we hold three kinds of information: crash
         reports, which Sentry deletes after at most 90 days, usage data, which we delete after at most 14 months, and
         records of sales, described under “The in-app purchase” above, which we keep until you ask us to delete them.
         None of them contains your name or contact details, so we usually can’t tell which records came from you. If you
