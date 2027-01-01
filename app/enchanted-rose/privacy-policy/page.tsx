@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Enchanted Rose Privacy Policy',
   description:
-    'Privacy policy for the Enchanted Rose live wallpaper for Android by Briare Brothers. From version 6.0 the app sends crash reports to Sentry. From version 6.0.1 it also offers optional in-app purchases, which Google Play handles. Versions with a “Share anonymous usage data” switch also send usage data to Google Analytics for Firebase, and that switch turns both usage data and crash reports off.',
+    'Privacy policy for the Enchanted Rose live wallpaper for Android by Briare Brothers. From version 6.0 the app sends crash reports to Sentry. From version 6.0.1 it also offers optional in-app purchases, which Google Play handles and RevenueCat keeps track of for us. Versions with a “Share anonymous usage data” switch also send usage data to Google Analytics for Firebase, and that switch turns both usage data and crash reports off.',
   alternates: {
     canonical: 'https://www.briarebrothers.com/enchanted-rose/privacy-policy',
   },
@@ -36,20 +36,21 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Enchanted Rose live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective November 27, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective January 1, 2027</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> From version 6.0, Enchanted Rose sends a crash
         report from your phone when something goes wrong. A report says what failed, describes your phone, and carries
         a random ID for your copy of the app. Version 6.0.1 adds optional in-app purchases, an unlock and donations,
         sold through Google Play. For them, the app checks with Google Play what your Google account owns, and Google’s
-        billing component in the app sends Google its own logs. The app never sees your payment details. Versions with
-        a “Share anonymous usage data” switch at the bottom of the settings screen also send usage data: how long the
-        wallpaper is on screen each day, which settings you choose, which of the app’s screens you open and the steps
-        of a purchase, with a random ID instead of anything that names you. That one switch turns usage data and crash
-        reports off. Nothing the app sends includes your name, contacts, precise location or advertising ID. It has no
-        ads or accounts, and we never sell your information. Version 5.2, the last version before 6.0, sends usage and
-        crash data to Google Firebase, as described under “Earlier versions” below.
+        billing component in the app sends Google its own logs. The app never sees your payment details. Google Play
+        tells RevenueCat, the service we use to keep track of sales, about each one, without your name or payment
+        details. Versions with a “Share anonymous usage data” switch at the bottom of the settings screen also send
+        usage data: how long the wallpaper is on screen each day, which settings you choose, which of the app’s screens
+        you open and the steps of a purchase, with a random ID instead of anything that names you. That one switch turns
+        usage data and crash reports off. Nothing the app sends includes your name, contacts, precise location or
+        advertising ID. It has no ads or accounts, and we never sell your information. Version 5.2, the last version
+        before 6.0, sends usage and crash data to Google Firebase, as described under “Earlier versions” below.
       </p>
 
       <H2>Who we are</H2>
@@ -224,9 +225,25 @@ export default function PrivacyPolicyPage() {
       </P>
       <P>
         Apart from the purchase steps in usage data, which the “Share anonymous usage data” switch turns off, the app
-        sends nothing about your purchases to us, and it has no server of its own. Your purchase record is kept by
-        Google, and you can see it in your Google Play order history. As the seller, we can look up orders in
-        our Google Play Console, and we do so only to handle refunds and support requests.
+        sends nothing about your purchases to us, and it has no server of its own. Google keeps your purchase record,
+        and you can see it in your Google Play order history. As the seller, we can look up orders in our Google Play
+        Console, which we do only to handle refunds and support requests, and we receive a record of each sale,
+        described next.
+      </P>
+      <P>
+        We use RevenueCat to keep track of sales. When you buy something, or a purchase is refunded, Google Play tells
+        RevenueCat which product it was, when, the price and currency, the country, and Google’s order number and
+        purchase code. RevenueCat files it under a random ID, and we copy the sale, without that ID, into our own sales
+        records on Google Cloud. Neither RevenueCat nor we receive your name, email address or payment details this way.
+        RevenueCat keeps these records for us as our service provider, under its{' '}
+        <a href="https://www.revenuecat.com/privacy/" className={linkClass}>
+          privacy policy
+        </a>
+        .
+      </P>
+      <P>
+        The app itself sends RevenueCat nothing and includes none of its code. The “Share anonymous usage data” switch
+        doesn’t affect these records, because they come from Google Play and not from the app.
       </P>
       <P>
         For the purchases, the app includes the Google Play Billing Library, Google’s component for selling in-app
@@ -326,6 +343,7 @@ export default function PrivacyPolicyPage() {
       <P>
         Version 5.2 also offers optional in-app purchases through Google Play, the same unlock and donations that
         version 6.0.1 sells. Google Play processes those purchases, and the app never sees your payment details.
+        RevenueCat keeps track of them for us too, as described under “In-app purchases” above.
       </P>
       <P>
         Version 6.0 removes all of these services, the purchases included, so all of its settings are free. Updating to
@@ -345,7 +363,8 @@ export default function PrivacyPolicyPage() {
         and later also includes the Google Play Billing Library, which checks your purchases with Google Play and
         sends Google its own logs, as described under “In-app purchases” above. The app is built with the Unity
         engine, but it isn’t connected to Unity’s online services, so Unity’s own analytics and crash reporting don’t
-        run in it.
+        run in it. Google Play also sends records of sales to RevenueCat, another service provider of ours, as described
+        under “In-app purchases” above.
       </P>
 
       <H2>Children</H2>
@@ -359,16 +378,18 @@ export default function PrivacyPolicyPage() {
 
       <H2>Your rights and deleting your data</H2>
       <P>
-        For version 6.0 and later, we hold two kinds of information: crash reports, which Sentry deletes after at most
-        90 days, and usage data, which we delete after at most 14 months. Neither contains your name or contact
+        For version 6.0 and later, we hold three kinds of information: crash reports, which Sentry deletes after at most
+        90 days, usage data, which we delete after at most 14 months, and records of sales, described under “In-app
+        purchases” above, which we keep until you ask us to delete them. None of them contains your name or contact
         details, so we usually can’t tell which records came from you. If you email us your phone’s model and roughly
         when you used the app or when it crashed, we will delete the matching crash reports and usage data within 30
-        days. To stop sending either, turn off “Share anonymous usage data” in the settings. If you buy something in
-        version 6.0.1 or later, we can also see the order in Google Play Console. The
-        purchase record itself belongs to your Google account and is held by Google under its own privacy policy, so
-        the unlock comes back if you install the app again. To remove the settings, the “unlocked” setting, the IDs,
-        usage counts and waiting reports stored on your device, clear the app’s data in Android’s settings or uninstall
-        the app.
+        days. If you email us the order number from your Google Play receipt, we will delete that sale from RevenueCat
+        and our copy of it within 30 days. We keep the sales reports that Google sends us for our accounts. To stop
+        sending crash reports and usage data, turn off “Share anonymous usage data” in the settings. If you buy
+        something in version 6.0.1 or later, we can also see the order in Google Play Console. Google’s own purchase
+        record belongs to your Google account and is held by Google under its own privacy policy, so the unlock comes
+        back if you install the app again. To remove the settings, the “unlocked” setting, the IDs, usage counts and
+        waiting reports stored on your device, clear the app’s data in Android’s settings or uninstall the app.
       </P>
       <P>
         If you have used an earlier version and want to know what analytics or crash data Google holds for it, or want
