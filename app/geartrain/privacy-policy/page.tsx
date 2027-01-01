@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Geartrain Privacy Policy',
   description:
-    'Privacy policy for Geartrain, the live wallpaper for Android by Briare Brothers. The app sends crash reports to Sentry and usage data to Google Analytics for Firebase, and a “Share anonymous usage data” switch turns both off. Google Play handles its optional in-app purchase.',
+    'Privacy policy for Geartrain, the live wallpaper for Android by Briare Brothers. The app sends crash reports to Sentry and usage data to Google Analytics for Firebase, and a “Share anonymous usage data” switch turns both off. Google Play handles its optional in-app purchase, and RevenueCat keeps track of sales for us.',
   alternates: {
     canonical: 'https://www.briarebrothers.com/geartrain/privacy-policy',
   },
@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Geartrain live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 29, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective January 1, 2027</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Geartrain sends a crash report from your phone when
@@ -44,7 +44,8 @@ export default function PrivacyPolicyPage() {
         and which of the app’s screens you open. Both carry a random ID for your copy of the app instead of anything
         that names you, and one switch, “Share anonymous usage data” at the bottom of the settings screen, turns both
         off. Nothing the app sends includes your name, contacts, precise location or advertising ID. The app has no ads
-        or accounts, and we never sell your information. Google Play handles the optional in-app purchase.
+        or accounts, and we never sell your information. Google Play handles the optional in-app purchase. It tells
+        RevenueCat, the service we use to keep track of sales, about each one, without your name or payment details.
       </p>
 
       <H2>Who we are</H2>
@@ -231,6 +232,21 @@ export default function PrivacyPolicyPage() {
         </a>
         .
       </P>
+      <P>
+        We use RevenueCat to keep track of sales. When you buy something, or a purchase is refunded, Google Play tells
+        RevenueCat which product it was, when, the price and currency, the country, and Google’s order number and
+        purchase code. RevenueCat files it under a random ID, and we copy the sale, without that ID, into our own sales
+        records on Google Cloud. Neither RevenueCat nor we receive your name, email address or payment details this way.
+        RevenueCat keeps these records for us as our service provider, under its{' '}
+        <a href="https://www.revenuecat.com/privacy/" className={linkClass}>
+          privacy policy
+        </a>
+        .
+      </P>
+      <P>
+        The app itself sends RevenueCat nothing and includes none of its code. The “Share anonymous usage data” switch
+        doesn’t affect these records, because they come from Google Play and not from the app.
+      </P>
 
       <H2>Permissions</H2>
       <P>
@@ -248,7 +264,9 @@ export default function PrivacyPolicyPage() {
         and crashes under its own privacy policy. The app includes Sentry and Google Analytics for Firebase, described
         under “Crash reports” and “Usage data” above, which handle data for us as our service providers. The app is
         built with the Unity engine, with Unity’s analytics, crash reporting, performance reporting and hardware
-        statistics switched off, so it sends Unity nothing, and we share nothing with other companies.
+        statistics switched off, so it sends Unity nothing. Google Play also sends records of sales to RevenueCat,
+        another service provider of ours, as described under “In-app purchases” above. We share nothing with other
+        companies.
       </P>
 
       <H2>Children</H2>
@@ -259,13 +277,16 @@ export default function PrivacyPolicyPage() {
 
       <H2>Your rights and deleting your data</H2>
       <P>
-        We hold two kinds of information: crash reports, which Sentry deletes after at most 90 days, and usage data,
-        which we delete after at most 14 months. Neither contains your name or contact details, so we usually can’t
-        tell which records came from you. If you email us your phone’s model and roughly when you used the app or when
-        it crashed, we will delete the matching crash reports and usage data within 30 days. To stop sending either,
-        turn off “Share anonymous usage data” in the settings. To remove the settings, IDs, usage counts and waiting
-        reports stored on your device, clear the app’s data in Android’s settings or uninstall the app. If Android’s backup is on for the app,
-        Android may put them back when you reinstall it.
+        We hold three kinds of information: crash reports, which Sentry deletes after at most 90 days, usage data, which
+        we delete after at most 14 months, and records of sales, described under “In-app purchases” above, which we keep
+        until you ask us to delete them. None of them contains your name or contact details, so we usually can’t tell
+        which records came from you. If you email us your phone’s model and roughly when you used the app or when it
+        crashed, we will delete the matching crash reports and usage data within 30 days. If you email us the order
+        number from your Google Play receipt, we will delete that sale from RevenueCat and our copy of it within 30
+        days. We keep the sales reports that Google sends us for our accounts. To stop sending crash reports and usage
+        data, turn off “Share anonymous usage data” in the settings. To remove the settings, IDs, usage counts and
+        waiting reports stored on your device, clear the app’s data in Android’s settings or uninstall the app. If
+        Android’s backup is on for the app, Android may put them back when you reinstall it.
       </P>
 
       <H2>Changes to this policy</H2>
