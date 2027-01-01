@@ -108,6 +108,12 @@ APPS = {
         'accent': (61, 79, 138),
         'icon': WORK / 'live-wallpapers' / 'tonights-moon' / 'Store Listing' / '2026' / 'icon-512.png',
     },
+    'space-battle': {
+        'name': 'Space Battle 3D',
+        'subtitle': 'Live Wallpaper',
+        'accent': (43, 107, 150),
+        'icon': WORK / 'live-wallpapers' / 'space-battle' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
 }
 
 # Project folders that aren't named after the slug
@@ -145,6 +151,7 @@ SCREENSHOTS = {
     'dunefield': _shots('dunefield', 'phone-01-hero', 'phone-02-lagoons', 'phone-04-winds', 'phone-05-red'),
     'geartrain': _shots('geartrain', 'phone-01-hero', 'phone-02-tourbillon', 'phone-06-lifted', 'phone-05-finishes'),
     'tonights-moon': _shots('tonights-moon', 'phone-01-hero', 'phone-03-crater', 'phone-04-eclipse', 'phone-07-paper'),
+    'space-battle': _shots('space-battle', 'phone-01-hero', 'phone-02-loss', 'phone-04-open', 'phone-03-hole'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows
