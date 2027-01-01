@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Gangsters Paradise Privacy Policy',
   description:
-    'Privacy policy for the Gangsters Paradise live wallpaper for Android by Briare Brothers. Version 3.0 has no internet access and collects nothing. Versions with a “Share anonymous usage data” switch send crash reports to Sentry and usage data to Google Analytics for Firebase, and that switch turns both off. Versions with a “Support the developer” button offer optional donations, which Google Play handles.',
+    'Privacy policy for the Gangsters Paradise live wallpaper for Android by Briare Brothers. Version 3.0 has no internet access and collects nothing. Versions with a “Share anonymous usage data” switch send crash reports to Sentry and usage data to Google Analytics for Firebase, and that switch turns both off. Versions with a “Support the developer” button offer optional donations, which Google Play handles and RevenueCat keeps track of for us.',
   alternates: {
     canonical: 'https://www.briarebrothers.com/gangsters-paradise/privacy-policy',
   },
@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
         <span className="gradient-text">Privacy Policy</span>
       </h1>
       <p className="text-zinc-400">Gangsters Paradise live wallpaper for Android</p>
-      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective December 29, 2026</p>
+      <p className="text-sm text-zinc-600 mt-1 mb-10">Effective January 1, 2027</p>
 
       <p className="border-l-2 border-blue-500 pl-5 py-1 text-zinc-300 leading-relaxed">
         <strong className={strongClass}>The short version:</strong> Version 3.0 of Gangsters Paradise has no access to
@@ -46,8 +46,9 @@ export default function PrivacyPolicyPage() {
         Both carry a random ID for your copy of the app instead of anything that names you, and that one switch turns
         both off. Nothing the app sends includes your name, contacts, precise location or advertising ID. Versions with
         a “Support the developer” button in the settings also offer optional donations, which Google Play handles: the
-        app never sees your payment details, and Google’s billing component in the app sends Google its own logs. The
-        app has no ads or accounts, and we never sell your information.
+        app never sees your payment details, and Google’s billing component in the app sends Google its own logs. Google
+        Play tells RevenueCat, the service we use to keep track of sales, about each donation, without your name or
+        payment details. The app has no ads or accounts, and we never sell your information.
       </p>
 
       <H2>Who we are</H2>
@@ -224,9 +225,24 @@ export default function PrivacyPolicyPage() {
       </P>
       <P>
         Apart from what usage data records about donations, which that switch turns off, the app sends nothing about
-        them to us, and it has no server of its own. Your purchase record is kept by Google, and you can see it in your
-        Google Play order history. As the seller, we can look up orders in our Google Play Console, and we do so only to
-        handle refunds and support requests.
+        them to us, and it has no server of its own. Google keeps your purchase record, and you can see it in your
+        Google Play order history. As the seller, we can look up orders in our Google Play Console, which we do only to
+        handle refunds and support requests, and we receive a record of each sale, described next.
+      </P>
+      <P>
+        We use RevenueCat to keep track of sales. When you donate, or a donation is refunded, Google Play tells
+        RevenueCat which donation it was, when, the price and currency, the country, and Google’s order number and
+        purchase code. RevenueCat files it under a random ID, and we copy the sale, without that ID, into our own sales
+        records on Google Cloud. Neither RevenueCat nor we receive your name, email address or payment details this way.
+        RevenueCat keeps these records for us as our service provider, under its{' '}
+        <a href="https://www.revenuecat.com/privacy/" className={linkClass}>
+          privacy policy
+        </a>
+        .
+      </P>
+      <P>
+        The app itself sends RevenueCat nothing and includes none of its code. The “Share anonymous usage data” switch
+        doesn’t affect these records, because they come from Google Play and not from the app.
       </P>
       <P>
         For the donations, the app includes the Google Play Billing Library, Google’s component for selling in-app
@@ -291,7 +307,8 @@ export default function PrivacyPolicyPage() {
         as our service providers. Versions with a “Support the developer” button in the settings also include the Google
         Play Billing Library, described under “Donations” above. The app is built with the Unity engine, with Unity’s
         analytics, advertising and
-        purchasing services switched off, and we share nothing with other companies.
+        purchasing services switched off. Google Play also sends records of sales to RevenueCat, another service
+        provider of ours, as described under “Donations” above. We share nothing with other companies.
       </P>
 
       <H2>Children</H2>
@@ -306,14 +323,16 @@ export default function PrivacyPolicyPage() {
       <H2>Your rights and deleting your data</H2>
       <P>
         Version 3.0 sends nothing, so for it we hold no information about you. For versions with the “Share anonymous
-        usage data” switch, we hold two kinds of information: crash reports, which Sentry deletes after at most 90
-        days, and usage data, which we delete after at most 14 months. Neither contains your name or contact details,
-        so we usually can’t tell which records came from you. If you email us your phone’s model and roughly when you
-        used the app or when it crashed, we will delete the matching crash reports and usage data within 30 days.
-        Records of donations are kept by Google, as described under “Donations” above. To stop sending either, turn off
-        “Share anonymous usage data” in the settings. To remove the settings, IDs, usage
-        counts and waiting reports stored on your device, clear the app’s data in Android’s settings or uninstall the
-        app.
+        usage data” switch, we hold three kinds of information: crash reports, which Sentry deletes after at most 90
+        days, usage data, which we delete after at most 14 months, and records of sales, described under “Donations”
+        above, which we keep until you ask us to delete them. None of them contains your name or contact details, so we
+        usually can’t tell which records came from you. If you email us your phone’s model and roughly when you used the
+        app or when it crashed, we will delete the matching crash reports and usage data within 30 days. If you email us
+        the order number from your Google Play receipt, we will delete that sale from RevenueCat and our copy of it
+        within 30 days. We keep the sales reports that Google sends us for our accounts. Google keeps its own records of
+        donations, as described under “Donations” above. To stop sending crash reports and usage data, turn off “Share
+        anonymous usage data” in the settings. To remove the settings, IDs, usage counts and waiting reports stored on
+        your device, clear the app’s data in Android’s settings or uninstall the app.
       </P>
 
       <H2>Changes to this policy</H2>
