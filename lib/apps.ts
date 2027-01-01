@@ -1,4 +1,4 @@
-// The thirteen live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The fourteen live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -16,7 +16,8 @@ export type AppSlug =
   | 'pinpoint'
   | 'dunefield'
   | 'geartrain'
-  | 'tonights-moon';
+  | 'tonights-moon'
+  | 'space-battle';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -148,6 +149,15 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     shortDescription: 'The real Moon, right now: true phase, real craters and shadows, five styles.',
     metaDescription:
       'Tonight’s Moon is a live wallpaper for Android: the Moon as it is right now, with its true phase, shadows cast by its real terrain, real lunar eclipses and five styles.',
+  },
+  'space-battle': {
+    slug: 'space-battle',
+    name: 'Space Battle 3D',
+    kind: 'Live Wallpaper',
+    packageId: 'com.briarebrothers.spacebattle',
+    shortDescription: 'A 3D space battle on your home screen. Tap to send your fighters into the war.',
+    metaDescription:
+      'Space Battle 3D is a live wallpaper for Android: two fleets at war on your home screen, with a fresh battle every hour, a war that grows over thirty days and five battlefields.',
   },
 };
 
