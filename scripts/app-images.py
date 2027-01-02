@@ -114,6 +114,12 @@ APPS = {
         'accent': (43, 107, 150),
         'icon': WORK / 'live-wallpapers' / 'space-battle' / 'Store Listing' / '2026' / 'icon-512.png',
     },
+    'cut-gem': {
+        'name': 'Cut Gem',
+        'subtitle': 'Diamond Live Wallpaper',
+        'accent': (74, 99, 200),
+        'icon': WORK / 'live-wallpapers' / 'cut-gem' / 'Store Listing' / '2026' / 'icon-512.png',
+    },
 }
 
 # Project folders that aren't named after the slug
@@ -152,6 +158,7 @@ SCREENSHOTS = {
     'geartrain': _shots('geartrain', 'phone-01-hero', 'phone-02-tourbillon', 'phone-06-lifted', 'phone-05-finishes'),
     'tonights-moon': _shots('tonights-moon', 'phone-01-hero', 'phone-03-crater', 'phone-04-eclipse', 'phone-07-paper'),
     'space-battle': _shots('space-battle', 'phone-01-hero', 'phone-02-loss', 'phone-04-open', 'phone-03-hole'),
+    'cut-gem': _shots('cut-gem', 'phone-01-hero', 'phone-03-stones', 'phone-04-under', 'phone-05-ring'),
 }
 
 # The Play feature graphic (1024 x 500) makes the Open Graph image when it exists; it shows

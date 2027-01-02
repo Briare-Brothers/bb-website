@@ -1,4 +1,4 @@
-// The fourteen live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
+// The fifteen live wallpaper apps: the facts the landing pages, their layouts, the sitemap and the
 // home page's product cards share. Page copy lives in each app's own `app/<slug>/page.tsx`.
 
 export const SITE_URL = 'https://www.briarebrothers.com';
@@ -17,7 +17,8 @@ export type AppSlug =
   | 'dunefield'
   | 'geartrain'
   | 'tonights-moon'
-  | 'space-battle';
+  | 'space-battle'
+  | 'cut-gem';
 
 export interface WallpaperApp {
   slug: AppSlug;
@@ -158,6 +159,15 @@ export const apps: Record<AppSlug, WallpaperApp> = {
     shortDescription: 'A 3D space battle on your home screen. Tap to send your fighters into the war.',
     metaDescription:
       'Space Battle 3D is a live wallpaper for Android: two fleets at war on your home screen, with a fresh battle every hour, a war that grows over thirty days and five battlefields.',
+  },
+  'cut-gem': {
+    slug: 'cut-gem',
+    name: 'Cut Gem',
+    kind: 'Diamond Live Wallpaper',
+    packageId: 'com.briarebrothers.cutgem',
+    shortDescription: 'A cut gem turns in the light and throws rainbows as you tilt. Drag to spin it.',
+    metaDescription:
+      'Cut Gem is a live wallpaper for Android: a cut stone that flashes and throws rainbows as you tilt, with twelve stones, ten cuts, six lights and a gold ring that carries your own words.',
   },
 };
 
